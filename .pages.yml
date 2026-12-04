@@ -75,6 +75,27 @@ content:
     fields:
       - { name: show_openalex, label: Show live citation figures and newest papers (OpenAlex), type: boolean }
       - { name: show_who, label: Show WHO outbreak notices, type: boolean }
+  - name: highlight
+    label: Highlight after a meeting
+    type: file
+    path: _data/highlight.yml
+    fields:
+      - { name: show, label: Show, type: boolean }
+      - { name: starts, label: Starts (date and time with -05:00), type: string }
+      - { name: hide_after, label: Hide after, type: string }
+      - { name: label, label: Small label, type: string }
+      - { name: title, label: Title, type: string }
+      - { name: note, label: Line under the title, type: string }
+      - { name: link, label: Link, type: string }
+      - { name: link_text, label: Link text, type: string }
+      - { name: notice_text, label: Text in the top bar, type: string }
+      - name: facts
+        label: Facts on the right
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Label, type: string }
+          - { name: value, label: Value, type: string }
   - name: journal
     label: Field journal
     type: file

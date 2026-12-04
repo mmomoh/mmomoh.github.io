@@ -656,7 +656,7 @@ a.who-li:hover h4{text-decoration:underline;text-underline-offset:3px}
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arr" viewBox="0 0 16 10"><path d="M0 5h14M10 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol><symbol id="ext" viewBox="0 0 10 10"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol></svg>
 
-{% assign ev = site.data.event %}{% if ev.show %}<a class="notice" id="notice" href="#astmh"><span class="live-dot" aria-hidden="true"></span><span id="noticeText">{{ ev.neutral_text | escape }}</span><span class="notice-go">Details</span></a>
+{% assign ev = site.data.event %}{% assign hl = site.data.highlight %}{% if ev.show or hl.show %}<a class="notice" id="notice" href="#astmh"><span class="live-dot" aria-hidden="true"></span><span id="noticeText">{{ ev.neutral_text | escape }}</span><span class="notice-go">Details</span></a>
 {% endif %}<header class="site">
   <div class="wrap bar">
     <a class="brand" href="#top"><span class="mono">MM</span><span class="brand-name">Mambu Momoh</span><span class="brand-cred">MLS · MS · PHD(C)</span></a>
@@ -705,6 +705,20 @@ a.who-li:hover h4{text-decoration:underline;text-underline-offset:3px}
       <div><dt>Where</dt><dd>{{ ev.place | escape }}</dd></div>
       <div><dt>Find it</dt><dd>{{ ev.find_text | escape }}</dd></div>
     </dl>
+  </div>
+</section>{% endif %}
+
+{% if hl.show %}<section class="event hl" id="highlight" aria-labelledby="hl-h" hidden>
+  <div class="wrap event-grid">
+    <div>
+      <p class="event-state"><span class="live-dot" aria-hidden="true"></span><span>{{ hl.label | escape }}</span></p>
+      <h2 id="hl-h">{{ hl.title | escape }}</h2>
+      <p class="event-note">{{ hl.note | escape }}</p>
+      <div class="event-actions"><a class="btn btn-solid" href="{{ hl.link }}" target="_blank" rel="noopener">{{ hl.link_text | default: "Read the paper" | escape }} <svg class="arrow"><use href="#arr"/></svg></a><a class="btn btn-ink" href="#journal">More news</a></div>
+    </div>
+    <dl class="event-facts">
+      {% for f in hl.facts %}<div><dt>{{ f.label | escape }}</dt><dd>{{ f.value | escape }}</dd></div>
+      {% endfor %}</dl>
   </div>
 </section>{% endif %}
 
@@ -1181,11 +1195,18 @@ a.who-li:hover h4{text-decoration:underline;text-underline-offset:3px}
     if(now>=Date.parse(EV.on_view_from))return 'onview';
     return 'before';
   }
+  var HL={{ site.data.highlight | jsonify }};
+  function hlOn(now){return !!(HL&&HL.show&&now>=Date.parse(HL.starts)&&(!HL.hide_after||now<Date.parse(HL.hide_after)));}
   function paintEvent(){
-    var nb=$('notice'), st=$('astmh'); if(!nb&&!st)return;
-    var ph=evPhase(fakeNow===null?Date.now():fakeNow), gone=ph==='gone', liveNow=ph==='onview'||ph==='during';
-    if(nb){nb.hidden=gone; if(!gone){$('noticeText').textContent=EV[ph+'_text']||EV.neutral_text; nb.querySelector('.live-dot').classList.toggle('on',liveNow);}}
+    var nb=$('notice'), st=$('astmh'), hs=$('highlight'); if(!nb&&!st&&!hs)return;
+    var now=fakeNow===null?Date.now():fakeNow, ph=evPhase(now), gone=ph==='gone', liveNow=ph==='onview'||ph==='during', useHL=gone&&hlOn(now);
+    if(nb){
+      if(!gone){nb.hidden=false;nb.setAttribute('href','#astmh');$('noticeText').textContent=EV[ph+'_text']||EV.neutral_text;nb.querySelector('.live-dot').classList.toggle('on',liveNow);}
+      else if(useHL){nb.hidden=false;nb.setAttribute('href','#highlight');$('noticeText').textContent=HL.notice_text;nb.querySelector('.live-dot').classList.remove('on');}
+      else nb.hidden=true;
+    }
     if(st){st.hidden=gone; if(!gone){$('evLabel').textContent=EV[ph+'_label']||EV.name; st.querySelector('.live-dot').classList.toggle('on',liveNow);}}
+    if(hs)hs.hidden=!useHL;
   }
   paintEvent(); setInterval(paintEvent,60000);
   window.mmSetNow=function(iso){fakeNow=iso?Date.parse(iso):null;paintEvent();};

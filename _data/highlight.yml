@@ -1,0 +1,19 @@
+# A short highlight shown in the bar at the top and the strip under your name
+# once the meeting notice has gone (after its hide_after date).
+# Change the text and link for each new paper. Set show to false to remove it.
+show: true
+starts: "2026-12-20T00:00:00-05:00"
+hide_after: "2027-03-31T00:00:00-05:00"
+label: New paper
+title: Ebola virus RNA in the eye, nine years after illness
+note: Linderman et al., and the EVICT-VR Study Investigators. The Lancet Microbe, 2026.
+link: https://doi.org/10.1016/j.lanmic.2026.101547
+link_text: Read the paper
+notice_text: "New in The Lancet Microbe: Ebola virus RNA in the eye, nine years after illness"
+facts:
+- label: Journal
+  value: The Lancet Microbe, 18 November 2026
+- label: Who
+  value: 25 people in Sierra Leone who needed retinal surgery
+- label: Found
+  value: Ebola virus RNA in the eye fluid of 2 of 10 survivors
