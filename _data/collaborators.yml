@@ -1,4 +1,4 @@
-# Collaborators: one row per institution. Leave paper and paper_link empty when there is no paper.
+# Collaborators: one row per institution. Leave paper and paper_link empty when there is no paper. Photo is optional.
 rows:
 - institution: Kenema Government Hospital, Sierra Leone
   people: Augustine Goba, Donald Grant, Sheik Humarr Khan
@@ -30,6 +30,9 @@ rows:
   paper: Andersen et al., Cell 2015
   paper_link: https://doi.org/10.1016/j.cell.2015.07.020
   note: ''
+  photo: /assets/img/scripps2019_andersen.jpg
+  photo_alt: Mambu Momoh with Kristian Andersen outside the Scripps Translational Science Institute in La Jolla
+  photo_caption: With Kristian Andersen at Scripps Research in La Jolla, 2019, when I was a visiting scientist there
 - institution: La Jolla Institute for Immunology
   people: Erica Ollmann Saphire
   work: Structural and antibody work on the Lassa and Ebola glycoproteins. We started working together when her lab was at Scripps Research, and we still do.

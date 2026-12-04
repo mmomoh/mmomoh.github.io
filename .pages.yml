@@ -92,6 +92,14 @@ content:
           - { name: text, label: Text, type: text }
           - { name: image, label: Image (optional), type: image }
           - { name: image_alt, label: Image description for screen readers, type: string }
+          - name: images
+            label: Two photos side by side (optional, instead of Image)
+            type: object
+            list: true
+            fields:
+              - { name: src, label: Photo, type: image }
+              - { name: alt, label: Photo description for screen readers, type: string }
+              - { name: caption, label: Caption, type: string }
   - name: talks
     label: Other talks
     type: file
@@ -168,6 +176,9 @@ content:
           - { name: paper, label: Paper (short form), type: string }
           - { name: paper_link, label: Paper link, type: string }
           - { name: note, label: Extra note (optional), type: text }
+          - { name: photo, label: Photo (optional), type: image }
+          - { name: photo_alt, label: Photo description for screen readers, type: string }
+          - { name: photo_caption, label: Photo caption, type: string }
   - name: questions
     label: Questions I'm often asked
     type: file

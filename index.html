@@ -402,6 +402,9 @@ footer{background:var(--stone)}
 .cl-w{min-width:0}
 .cl-n{font-size:15px;font-weight:600;color:var(--ink)}
 .cl-w p{font-size:15px;color:var(--ink-2);margin-top:4px;max-width:60ch}
+.cl-ph{margin:16px 0 0;max-width:340px}
+.cl-ph img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.cl-ph figcaption{font-size:12.5px;line-height:1.45;color:var(--ink-3);margin-top:7px}
 .cl-w .cl-m{font-size:14px;color:var(--ink-3);margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
 .cl-p{font-size:13.5px;font-weight:600;color:var(--label);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
 .cl-p:hover{text-decoration:underline}
@@ -409,6 +412,11 @@ footer{background:var(--stone)}
 .li .jl{margin-top:10px}.li .jl a{font-size:13.5px;font-weight:600;color:var(--label);text-decoration:none;display:inline-flex;align-items:center;gap:8px}.li .jl a:hover{text-decoration:underline}
 .li .jf{margin:14px 0 0;max-width:480px}
 .li .jf img{display:block;width:100%;height:auto;max-width:100%;border:1px solid var(--line)}
+.li .jf-two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px;max-width:620px}
+.li .jf-two .jfig{margin:0;min-width:0}
+.li .jf-two .jf{margin:0;max-width:none}
+.li .jf-two .jf img{aspect-ratio:4/3;object-fit:cover}
+.li .jfig figcaption{font-size:12.5px;line-height:1.45;color:var(--ink-3);margin-top:7px}
 
 /* ---------- November 2026 pass ---------- */
 
@@ -801,7 +809,7 @@ a.who-li:hover h4{text-decoration:underline;text-underline-offset:3px}
       <p class="lead">Most of my work came out of the Viral Hemorrhagic Fever Consortium, a group of university, government and industry labs working on Lassa fever and Ebola with Kenema Government Hospital. These are the people I worked with most, each with one paper we published together.</p>
     </div>
     <div class="cl">
-      {% for r in site.data.collaborators.rows %}<div class="cl-row"><h3>{{ r.institution | escape }}</h3><div class="cl-w">{% if r.people != "" and r.people %}<div class="cl-n">{{ r.people | escape }}</div>{% endif %}<p>{{ r.work | escape }}</p>{% if r.note != "" and r.note %}<p class="cl-m">{{ r.note | escape }}</p>{% endif %}</div>{% if r.paper_link != "" and r.paper_link %}<a class="cl-p" href="{{ r.paper_link }}" target="_blank" rel="noopener">{{ r.paper | escape }} <svg class="arrow" style="width:10px"><use href="#ext"/></svg></a>{% else %}<span class="cl-p cl-none"></span>{% endif %}</div>
+      {% for r in site.data.collaborators.rows %}<div class="cl-row"><h3>{{ r.institution | escape }}</h3><div class="cl-w">{% if r.people != "" and r.people %}<div class="cl-n">{{ r.people | escape }}</div>{% endif %}<p>{{ r.work | escape }}</p>{% if r.note != "" and r.note %}<p class="cl-m">{{ r.note | escape }}</p>{% endif %}{% if r.photo != "" and r.photo %}<figure class="cl-ph"><div class="jf"><img src="{{ r.photo | remove_first: '/' }}" alt="{{ r.photo_alt | escape }}" loading="lazy"></div>{% if r.photo_caption != "" and r.photo_caption %}<figcaption>{{ r.photo_caption | escape }}</figcaption>{% endif %}</figure>{% endif %}</div>{% if r.paper_link != "" and r.paper_link %}<a class="cl-p" href="{{ r.paper_link }}" target="_blank" rel="noopener">{{ r.paper | escape }} <svg class="arrow" style="width:10px"><use href="#ext"/></svg></a>{% else %}<span class="cl-p cl-none"></span>{% endif %}</div>
       {% endfor %}</div>
     <p class="note" style="margin-bottom:88px">Affiliations are given as they were when we worked together, except where the work continues.</p>
   </div>
@@ -851,7 +859,7 @@ a.who-li:hover h4{text-decoration:underline;text-underline-offset:3px}
       <div class="three-h"><h3 id="three-h">One man, three experiences</h3><p>The title of my 2019 seminar at the Wistar Institute</p></div>
       <div class="exp">
         <article>
-          <figure><img src="assets/img/kenema_ppe.jpg" alt="Mambu Momoh in a white protective suit and powered respirator hood, working at a biosafety cabinet in the Kenema laboratory" width="718" height="764" loading="lazy"></figure>
+          <figure><img src="assets/img/kenema_ppe_2014.jpg" alt="Mambu Momoh in a white protective suit and powered respirator hood, working at a biosafety cabinet in the Kenema laboratory" width="720" height="900" loading="lazy"></figure>
           <div class="when">Responder · 2014</div>
           <h4>In the laboratory</h4>
           <p>When Ebola reached Kenema in May 2014, I was on the laboratory team that confirmed Sierra Leone's first case. We kept testing through the months that followed, under extreme, unimaginable conditions and with very few resources, while seeing many colleagues succumb to the disease.</p>
@@ -898,23 +906,14 @@ a.who-li:hover h4{text-decoration:underline;text-underline-offset:3px}
     <div class="talks">
       <div class="talk">
         <div class="pics two">
-          <figure><span class="zoom"><img src="assets/img/talk_copenhagen.jpg" alt="Mambu Momoh speaking at a lectern below a slide about the Ebola response in Kenema" width="899" height="676" loading="lazy"></span><figcaption>Speaking at UN City. Photo: Viral Hemorrhagic Fever Consortium</figcaption></figure>
-          <figure><span class="zoom"><img src="assets/img/uncity_full.jpg" alt="Mambu Momoh outside the UN City entrance in Copenhagen" width="700" height="933" loading="lazy"></span><figcaption>UN City, Copenhagen</figcaption></figure>
+          <figure><span class="zoom"><img src="assets/img/astmh26_conversation.jpg" alt="Mambu Momoh at his board in the ASTMH exhibition hall, explaining the work to a visitor" width="1200" height="900" loading="lazy"></span><figcaption>Talking a visitor through the data</figcaption></figure>
+          <figure><span class="zoom"><img src="assets/img/astmh26_board.jpg" alt="Mambu Momoh smiling beside abstract 6200 at ASTMH 2026" width="900" height="1200" loading="lazy"></span><figcaption>Abstract 6200, Gaylord National Harbor</figcaption></figure>
         </div>
         <div class="body">
-          <div class="d">December 2019 · UN City, Copenhagen</div>
-          <h3>Joint UNICEF, UNFPA and WHO meeting with manufacturers and suppliers</h3>
-          <p>WHO invited me to the 2019 joint meeting, held under the theme "Improving the Response of Global Public Health in a Fast-Changing World." I spoke about the Ebola response in Kenema: what the district did for itself, the partners who left, and the laboratory that detected the first case and kept diagnosing patients with the few partners who stayed.</p>
-          <p class="quiet">Invitation from WHO's Director of Regulation of Medicines and other Health Technologies, 15 November 2019.</p>
-        </div>
-      </div>
-      <div class="talk flip">
-        <div class="pics"><figure class="poster"><span class="zoom"><img src="assets/img/wistar.jpg" alt="Easel in the Wistar Institute lobby with a poster for the special seminar Surviving Ebola: One Man, Three Experiences, Friday September 20, 2019" width="700" height="875" loading="lazy"></span><figcaption>Grossman Auditorium, the Wistar Institute</figcaption></figure></div>
-        <div class="body">
-          <div class="d">20 September 2019 · The Wistar Institute, Philadelphia</div>
-          <h3>Surviving Ebola: One Man, Three Experiences</h3>
-          <p>A special seminar, free and open to the public. The title became the way I tell this story: as a laboratory responder, as a patient, and as a scientist studying survivors.</p>
-          <p class="quiet">The same month I also spoke at Merck &amp; Co.'s Ebola Chief's Round seminar in Philadelphia.</p>
+          <div class="d">19 November 2026 · ASTMH Annual Meeting, National Harbor, Maryland</div>
+          <h3>Decade-long antibody trajectories in Ebola survivors</h3>
+          <p>Abstract 6200 at the American Society of Tropical Medicine and Hygiene annual meeting. It tracks which Ebola proteins survivors' antibodies recognize over close to ten years, and whether those antibodies still work, alongside their household contacts and people from the same communities with no history of Ebola.</p>
+          <p class="quiet">Preliminary and not yet peer reviewed, so the results on the board are blurred in these photos.</p>
         </div>
       </div>
       <div class="talk">
@@ -933,6 +932,39 @@ a.who-li:hover h4{text-decoration:underline;text-underline-offset:3px}
           <h3>Patient perspective: surviving Ebola disease</h3>
           <p>The opening talk at MSD's stand-alone scientific symposium on its Ebola vaccine. The session was chaired by Jean-Marie Okwo Bele, former director of WHO's Department of Vaccines and Immunization, with speakers from Merck and the Ghana Food and Drugs Authority.</p>
           <p class="quiet">Times shown in CET, from the published programme.</p>
+        </div>
+      </div>
+      <div class="talk">
+        <div class="pics two">
+          <figure><span class="zoom"><img src="assets/img/uncity_audience.jpg" alt="Mambu Momoh at the lectern in a full auditorium at UN City, below a slide titled Early response efforts" width="960" height="720" loading="lazy"></span><figcaption>Speaking at UN City. Photo: Viral Hemorrhagic Fever Consortium</figcaption></figure>
+          <figure><span class="zoom"><img src="assets/img/uncity_lectern.jpg" alt="Mambu Momoh speaking at a lectern with his name card, below the United Nations emblem" width="720" height="960" loading="lazy"></span><figcaption>UN City, Copenhagen</figcaption></figure>
+        </div>
+        <div class="body">
+          <div class="d">December 2019 · UN City, Copenhagen</div>
+          <h3>Joint UNICEF, UNFPA and WHO meeting with manufacturers and suppliers</h3>
+          <p>WHO invited me to the 2019 joint meeting, held under the theme "Improving the Response of Global Public Health in a Fast-Changing World." I spoke about the Ebola response in Kenema: what the district did for itself, the partners who left, and the laboratory that detected the first case and kept diagnosing patients with the few partners who stayed.</p>
+          <p class="quiet">Invitation from WHO's Director of Regulation of Medicines and other Health Technologies, 15 November 2019.</p>
+        </div>
+      </div>
+      <div class="talk flip">
+        <div class="pics"><figure class="poster"><span class="zoom"><img src="assets/img/wistar.jpg" alt="Easel in the Wistar Institute lobby with a poster for the special seminar Surviving Ebola: One Man, Three Experiences, Friday September 20, 2019" width="700" height="875" loading="lazy"></span><figcaption>Grossman Auditorium, the Wistar Institute</figcaption></figure></div>
+        <div class="body">
+          <div class="d">20 September 2019 · The Wistar Institute, Philadelphia</div>
+          <h3>Surviving Ebola: One Man, Three Experiences</h3>
+          <p>A special seminar, free and open to the public. The title became the way I tell this story: as a laboratory responder, as a patient, and as a scientist studying survivors.</p>
+          <p class="quiet">The same month I also spoke at Merck &amp; Co.'s Ebola Chief's Round seminar in Philadelphia.</p>
+        </div>
+      </div>
+      <div class="talk">
+        <div class="pics two">
+          <figure><span class="zoom"><img src="assets/img/vhfc2019_talk.jpg" alt="Mambu Momoh speaking beside a wooden lectern at the Viral Hemorrhagic Fever Consortium meeting" width="720" height="540" loading="lazy"></span><figcaption>At the consortium meeting, Boulder</figcaption></figure>
+          <figure><span class="zoom"><img src="assets/img/vhfc2019_setup.jpg" alt="Mambu Momoh standing beside Matt Boisen, who is setting up a laptop at the lectern" width="450" height="600" loading="lazy"></span><figcaption>Matt Boisen, the meeting host, setting up before my talk</figcaption></figure>
+        </div>
+        <div class="body">
+          <div class="d">July 2019 · Viral Hemorrhagic Fever Consortium meeting, Boulder, Colorado</div>
+          <h3>Updates on the Ebola outbreak response in Sierra Leone</h3>
+          <p>An update from Kenema for the Viral Hemorrhagic Fever Consortium, the group of university, government and industry labs that works with Kenema Government Hospital on Lassa fever and Ebola.</p>
+          <p class="quiet">Matt Boisen of Zalgen Labs hosted the meeting. His company's rapid tests are the ones we validated at Kenema.</p>
         </div>
       </div>
       <div class="more-talks">
@@ -960,7 +992,7 @@ a.who-li:hover h4{text-decoration:underline;text-underline-offset:3px}
     <div>
       <h3 class="col" style="font-size:40px;margin:0 0 22px">Field journal</h3>
       <div class="list">
-        {% for e in site.data.journal.entries %}<div class="li"><div class="d">{{ e.date | escape }}</div><h4>{{ e.title | escape }}</h4><p>{{ e.text | escape }}</p>{% if e.link != "" and e.link %}<p class="jl"><a href="{{ e.link }}" target="_blank" rel="noopener">{{ e.link_text | default: "Read it" | escape }} <svg class="arrow" style="width:10px"><use href="#ext"/></svg></a></p>{% endif %}{% if e.image != "" and e.image %}<figure class="jf"><img src="{{ e.image | remove_first: '/' }}" alt="{{ e.image_alt | escape }}" loading="lazy"></figure>{% endif %}</div>
+        {% for e in site.data.journal.entries %}<div class="li"><div class="d">{{ e.date | escape }}</div><h4>{{ e.title | escape }}</h4><p>{{ e.text | escape }}</p>{% if e.link != "" and e.link %}<p class="jl"><a href="{{ e.link }}" target="_blank" rel="noopener">{{ e.link_text | default: "Read it" | escape }} <svg class="arrow" style="width:10px"><use href="#ext"/></svg></a></p>{% endif %}{% if e.image != "" and e.image %}<figure class="jf"><img src="{{ e.image | remove_first: '/' }}" alt="{{ e.image_alt | escape }}" loading="lazy"></figure>{% endif %}{% if e.images %}<div class="jf-two">{% for im in e.images %}<figure class="jfig"><div class="jf"><img src="{{ im.src | remove_first: '/' }}" alt="{{ im.alt | escape }}" loading="lazy"></div>{% if im.caption != "" and im.caption %}<figcaption>{{ im.caption | escape }}</figcaption>{% endif %}</figure>{% endfor %}</div>{% endif %}</div>
         {% endfor %}</div>
     </div>
     {% if site.data.live.show_who %}<aside class="who" aria-labelledby="who-h">

@@ -1,6 +1,6 @@
 # Numbers in the Research record section. Update the values and the note when citations change.
 stats:
-- value: '45'
+- value: '46'
   label: peer-reviewed journal papers
   source: Listed under Publications
 - value: '5,423'
