@@ -53,6 +53,18 @@ entries:
   link_text: Read the IgG abstract
   image: ''
   image_alt: ''
+- date: November 2024
+  title: With the lab at ASTMH 2024, New Orleans
+  text: I attended the American Society of Tropical Medicine and Hygiene annual meeting in New Orleans with Dr. John Schieffelin's lab, our wider research group, and fellow PhD students.
+  image: ''
+  image_alt: ''
+  images:
+  - src: /assets/img/astmh24_group.jpg
+    alt: Mambu Momoh with members of the Schieffelin lab and research group at the ASTMH 2024 annual meeting
+    caption: The Schieffelin lab and our research group
+  - src: /assets/img/astmh24_meeting.jpg
+    alt: Mambu Momoh with fellow PhD students in front of the ASTMH 2024 Annual Meeting sign in New Orleans
+    caption: ASTMH 2024 Annual Meeting, New Orleans
 - date: '2024'
   title: Neutralizing antibodies persist two years after Ebola
   text: A Sierra Leone survivor cohort study in The Journal of Infectious Diseases, which I co-authored.
