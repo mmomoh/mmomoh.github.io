@@ -1,7 +1,8 @@
 # The meeting notice shown in the bar at the top of the site and in the strip under your name.
 # The site reads the clock and picks the right wording by itself: before, on the day, during, after.
 # Set show to false to remove both the bar and the strip.
-show: true
+# ASTMH 2026 is over: switched off on 5 December 2026 at MM's request. For the next meeting, edit the details below and set show back to true.
+show: false
 name: ASTMH 2026
 abstract: "6200"
 title: Decade-Long Antigen-Resolved and Functional Antibody Trajectories Among Ebola Virus Survivors, Household Contacts, and Community Controls in Eastern Sierra Leone

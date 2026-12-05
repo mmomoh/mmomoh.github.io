@@ -2,7 +2,7 @@
 # once the meeting notice has gone (after its hide_after date).
 # Change the text and link for each new paper. Set show to false to remove it.
 show: true
-starts: '2026-12-20T00:00:00-05:00'
+starts: '2026-12-05T00:00:00-05:00'
 hide_after: '2027-03-31T00:00:00-05:00'
 label: Preprint, co-first author
 title: How Ebola reached healthcare workers at Kenema
@@ -15,5 +15,7 @@ facts:
   value: medRxiv, 28 October 2026
 - label: Authors
   value: Christopher Shin and Mambu Momoh, co-first authors
+- label: Data
+  value: 279 Ebola virus genomes from Kenema District, 35 from infected healthcare workers
 - label: Status
   value: Preprint, not yet peer reviewed

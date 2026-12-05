@@ -457,6 +457,8 @@ footer{background:var(--stone)}
 .cl-p{font-size:14px;font-weight:600;color:var(--label);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
 .cl-p:hover{text-decoration:underline}
 .cl-row{scroll-margin-top:96px}
+.cl-r .cl-p{display:inline;text-wrap:pretty}
+.cl-r .cl-p .arrow{margin-left:6px;vertical-align:0}
 .cl-r{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-width:0}
 .cl-also{display:flex;flex-direction:column;gap:5px;font-size:14px;line-height:1.4;width:100%;padding-top:10px;border-top:1px dashed var(--line)}
 .cl-al{font-size:12px;font-weight:600;color:var(--ink-3)}
@@ -716,7 +718,7 @@ body{font-kerning:normal}
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arr" viewBox="0 0 16 10"><path d="M0 5h14M10 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol><symbol id="ext" viewBox="0 0 10 10"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol></svg>
 
-{% assign ev = site.data.event %}{% assign hl = site.data.highlight %}{% if ev.show or hl.show %}<a class="notice" id="notice" href="#astmh"><span class="live-dot" aria-hidden="true"></span><span id="noticeText">{{ ev.neutral_text | escape }}</span><span class="notice-go">Details</span></a>
+{% assign ev = site.data.event %}{% assign hl = site.data.highlight %}{% if ev.show or hl.show %}<a class="notice" id="notice" href="{% if ev.show %}#astmh{% else %}#highlight{% endif %}"><span class="live-dot" aria-hidden="true"></span><span id="noticeText">{% if ev.show %}{{ ev.neutral_text | escape }}{% else %}{{ hl.notice_text | escape }}{% endif %}</span><span class="notice-go">Details</span></a>
 {% endif %}<header class="site">
   <div class="wrap bar">
     <a class="brand" href="#top"><span class="mono">MM</span><span class="brand-name">Mambu Momoh</span><span class="brand-cred">MS · PhD candidate</span></a>
@@ -768,7 +770,7 @@ body{font-kerning:normal}
   </div>
 </section>{% endif %}
 
-{% if hl.show %}<section class="event hl" id="highlight" aria-labelledby="hl-h" hidden>
+{% if hl.show %}<section class="event hl" id="highlight" aria-labelledby="hl-h"{% if ev.show %} hidden{% endif %}>
   <div class="wrap event-grid">
     <div>
       <p class="event-state"><span class="live-dot" aria-hidden="true"></span><span>{{ hl.label | escape }}</span></p>
@@ -786,8 +788,8 @@ body{font-kerning:normal}
   <div class="wrap">
     <div class="rel-head"><h2 class="eyebrow" id="rel-h">Where I have worked</h2></div>
     <div class="rel-grid">
-      <div class="rel-card"><span class="tag-box">KGH</span><h3>Kenema Government Hospital, Sierra Leone Ministry of Health</h3><div class="role">Deputy Director &amp; Senior Scientific Officer</div><div class="scope">National Lassa and Ebola reference laboratory</div><div class="rl" aria-hidden="true"><span class="rl-y">2009 to 2022</span><span class="rl-t" style="--s:.1;--e:.75"><i></i></span></div></div>
-      <div class="rel-card"><span class="tag-box">TU</span><h3>Tulane University School of Medicine</h3><div class="role">PhD Candidate, Biomedical Sciences</div><div class="role">Principal Investigator, NIH/NIAID CREID Pilot award study</div><div class="role">Co-Investigator, Merck-funded study of Ebola vaccine responses in survivors</div><div class="scope">Survivor and vaccine immunology</div><div class="rl" aria-hidden="true"><span class="rl-y">2022 to now</span><span class="rl-t now" style="--s:.75;--e:.995"><i></i></span></div></div>
+      <div class="rel-card"><span class="tag-box">KGH</span><h3>Kenema Government Hospital, Sierra Leone Ministry of Health</h3><div class="role">Deputy Director &amp; Senior Scientific Officer</div><div class="scope">National Lassa and Ebola reference laboratory</div><div class="rl" aria-hidden="true"><span class="rl-y">2007 to 2022</span><span class="rl-t" style="--s:0;--e:.75"><i></i></span></div></div>
+      <div class="rel-card"><span class="tag-box">TU</span><h3>Tulane University School of Medicine</h3><div class="role">PhD Candidate, Biomedical Sciences</div><div class="role">Principal Investigator, NIH/NIAID CREID Pilot award study</div><div class="role">Co-Investigator, Merck-funded study of Ebola vaccine responses in survivors</div><div class="scope">Survivor and vaccine immunology</div><div class="rl" aria-hidden="true"><span class="rl-y">2021 to now · MS, then PhD</span><span class="rl-t now" style="--s:.7;--e:.995"><i></i></span></div></div>
       <div class="rel-card"><span class="tag-box">ETU</span><h3>Eastern Technical University of Sierra Leone</h3><div class="role">Associate Lecturer &amp; Training Coordinator</div><div class="scope">National Diploma in Medical Laboratory Technology; 500+ student research projects supervised</div><div class="rl" aria-hidden="true"><span class="rl-y">2009 to 2022</span><span class="rl-t" style="--s:.1;--e:.75"><i></i></span></div></div>
     </div>
     <div class="rel-prog">

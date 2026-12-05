@@ -92,6 +92,9 @@ rows:
   paper_link: https://doi.org/10.1016/S2214-109X(26)00090-2
   note: ''
   filter_note: The programme's study protocol and its first results paper.
+  photo: /assets/img/kgh2023_cepi_bsl3.webp
+  photo_alt: Mambu Momoh with members of a CEPI team in protective coveralls at the door of the BSL-3 laboratory at Kenema Government Hospital
+  photo_caption: Leading the CEPI team into our BSL-3 laboratory at Kenema Government Hospital, August 2023
   also:
   - label: Penfold et al., PLoS ONE 2023 (study protocol)
     link: https://doi.org/10.1371/journal.pone.0283643
