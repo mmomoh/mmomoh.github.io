@@ -149,9 +149,9 @@ section{scroll-margin-top:80px}
 /* relationships */
 .rel{background:var(--mist);border-bottom:1px solid var(--line)}
 .rel-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:44px}
-.rel-grid{display:grid;grid-template-columns:1fr;border:1px solid var(--line);margin-block:22px 48px;background:var(--surface)}
+.rel-grid{display:grid;grid-template-columns:1fr;border:1px solid var(--line);margin-block:22px 0;background:var(--surface)}
 @media(min-width:640px){.rel-grid{grid-template-columns:1fr 1fr}}
-@media(min-width:1000px){.rel-grid{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:1000px){.rel-grid{grid-template-columns:repeat(3,1fr)}}
 .rel-card{padding:26px 26px 28px;border-bottom:1px solid var(--line);display:flex;flex-direction:column}
 @media(min-width:640px){.rel-card{border-right:1px solid var(--line)}}
 .rel-card:last-child{border-right:none}
@@ -159,6 +159,30 @@ section{scroll-margin-top:80px}
 .rel-card h3{font-size:22px;line-height:1.2}
 .rel-card .role{font-size:14px;font-weight:700;color:var(--ink);margin-top:10px}
 .rel-card .scope{font-size:14px;color:var(--ink-2);margin-top:4px}
+.rel-card .role+.role{margin-top:4px}
+.rl{margin-top:auto;padding-top:24px}
+.rl-y{display:block;font-size:12px;font-weight:600;color:var(--ink-3);font-variant-numeric:tabular-nums;margin-bottom:9px}
+.rl-t{position:relative;display:block;height:1px;background:var(--line)}
+.rl-t::before{content:"";position:absolute;left:0;right:0;top:-3px;height:7px;opacity:.5;background:linear-gradient(var(--ink-3),var(--ink-3)) 15% 0/1px 100% no-repeat,linear-gradient(var(--ink-3),var(--ink-3)) 40% 0/1px 100% no-repeat,linear-gradient(var(--ink-3),var(--ink-3)) 65% 0/1px 100% no-repeat,linear-gradient(var(--ink-3),var(--ink-3)) 90% 0/1px 100% no-repeat}
+.rl-t i{position:absolute;top:-1px;height:3px;left:calc(var(--s)*100%);width:calc((var(--e) - var(--s))*100%);background:var(--gold);border-radius:2px}
+.rl-t.now i::after{content:"";position:absolute;right:-4px;top:50%;width:8px;height:8px;border-radius:50%;background:var(--gold);transform:translateY(-50%);box-shadow:0 0 0 3px color-mix(in srgb,var(--gold) 22%,transparent)}
+.rel-prog:hover .tag-box{background:var(--navy);color:var(--gold-soft);border-color:var(--navy);border-style:solid}
+.rp-t .tag-box{transition:background-color 260ms var(--ease-out),color 260ms var(--ease-out),border-color 260ms var(--ease-out)}
+@media(min-width:640px) and (max-width:999px){.rel-card:nth-child(2){border-right:none}.rel-card:nth-child(3){grid-column:1/-1}}
+.rel-prog{display:grid;grid-template-columns:1fr;gap:14px;border:1px solid var(--line);border-top:none;padding:22px 26px 24px;margin-bottom:48px}
+@media(min-width:1000px){.rel-prog{grid-template-columns:150px minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center}}
+.rp-k{font-size:13px;font-weight:600;color:var(--label);letter-spacing:.01em}
+.rp-t{display:flex;gap:16px;align-items:flex-start}
+.rp-t .tag-box{margin-bottom:0;border-style:dashed}
+.rp-t h3{font-size:20px;line-height:1.2}
+.rp-m{font-size:14px;color:var(--ink-2);margin-top:6px;line-height:1.5}
+.rp-m span{display:block;text-wrap:pretty}
+.rp-r{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.rp-c{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap}
+.rp-c span{font-size:11px;font-weight:700;letter-spacing:.06em;font-variant-numeric:tabular-nums;color:var(--ink-3);border:1px solid var(--line);padding:4px 7px;line-height:1}
+.rp-c span.me{background:var(--gold);border-color:var(--gold);color:#0E1C26}
+.rp-r li{font-size:14px;font-weight:700;color:var(--ink);padding-left:14px;position:relative}
+.rp-r li::before{content:'';position:absolute;left:0;top:.62em;width:6px;height:1px;background:var(--ink-3)}
 
 /* section heads */
 .sh{display:grid;grid-template-columns:1fr;gap:18px;align-items:end;padding-top:80px;margin-bottom:40px}
@@ -421,7 +445,7 @@ footer{background:var(--stone)}
 /* collaborators */
 .cl{border-top:1px solid var(--line)}
 .cl-row{display:grid;grid-template-columns:1fr;gap:8px;padding:24px 0;border-bottom:1px solid var(--line)}
-@media(min-width:900px){.cl-row{grid-template-columns:260px 1fr 230px;gap:32px;align-items:baseline}}
+@media(min-width:900px){.cl-row{grid-template-columns:240px 1fr 262px;gap:32px;align-items:baseline}}
 .cl-row h3{font-size:22px;line-height:1.25}
 .cl-w{min-width:0}
 .cl-n{font-size:15px;font-weight:600;color:var(--ink)}
@@ -432,6 +456,22 @@ footer{background:var(--stone)}
 .cl-w .cl-m{font-size:14px;color:var(--ink-3);margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
 .cl-p{font-size:14px;font-weight:600;color:var(--label);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
 .cl-p:hover{text-decoration:underline}
+.cl-row{scroll-margin-top:96px}
+.cl-r{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-width:0}
+.cl-also{display:flex;flex-direction:column;gap:5px;font-size:14px;line-height:1.4;width:100%;padding-top:10px;border-top:1px dashed var(--line)}
+.cl-al{font-size:12px;font-weight:600;color:var(--ink-3)}
+.cl-also a{color:var(--ink-2);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.cl-also a:hover{color:var(--ink);text-decoration-color:currentColor}
+.cl-ct{display:grid;grid-template-columns:auto 1fr;column-gap:12px;row-gap:2px;align-items:center;text-align:left;font:inherit;color:var(--ink);background:none;border:1px solid var(--line);padding:7px 14px 7px 7px;cursor:pointer;min-height:44px}
+.cl-ct:hover{border-color:var(--ink)}
+.cl-ct:focus-visible{outline:2px solid var(--label);outline-offset:2px}
+.mp{grid-row:1/3;display:grid;grid-template-rows:repeat(8,4px);grid-auto-flow:column;grid-auto-columns:4px;gap:2px;padding:5px 6px;background:var(--navy);border-radius:4px;clip-path:polygon(7px 0,100% 0,100% 100%,0 100%,0 7px);min-width:48px;min-height:44px}
+.mp i{border-radius:50%;background:#1A3344}
+.mp i.f{background:#4B4631}
+.mp i.h{background:#F4CC5C;transition:background-color 200ms var(--ease-out)}
+.cl-ct:hover .mp i.h{background:#FFE29A}
+.cl-cn{font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
+.cl-cs{font-size:12px;color:var(--ink-3)}
 
 .li .jl{margin-top:10px}.li .jl a{font-size:14px;font-weight:600;color:var(--label);text-decoration:none;display:inline-flex;align-items:center;gap:8px}.li .jl a:hover{text-decoration:underline}
 .li .jf{margin:14px 0 0;max-width:480px}
@@ -516,7 +556,7 @@ footer{background:var(--stone)}
 .live-line a:hover{text-decoration:underline}
 
 /* the plate: one well per paper */
-.platefig{margin:0 0 56px;display:grid;grid-template-columns:1fr;gap:28px;align-items:stretch}
+.platefig{scroll-margin-top:88px;margin:0 0 56px;display:grid;grid-template-columns:1fr;gap:28px;align-items:stretch}
 @media(min-width:1000px){.platefig{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:40px}}
 .plate-body{--gap:clamp(3px,.7vw,8px);background:var(--navy);color:var(--on-navy-3);border-radius:18px;clip-path:polygon(34px 0,100% 0,100% 100%,0 100%,0 34px);padding:clamp(14px,2.4vw,28px);padding-left:clamp(10px,1.6vw,18px);display:grid;grid-template-columns:clamp(16px,2vw,24px) 1fr;grid-template-rows:auto 1fr;gap:var(--gap);box-shadow:var(--shadow)}
 .plate-cols{grid-column:2;display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gap);font-size:clamp(9px,1.1vw,12px);font-weight:600;text-align:center;font-variant-numeric:tabular-nums}
@@ -526,6 +566,17 @@ footer{background:var(--stone)}
 button.well{cursor:pointer;border-color:color-mix(in srgb,#F1C95B 55%,var(--plate-edge));background:color-mix(in srgb,#F4CC5C calc(var(--od)*100%),#2A2A1F);transition:background-color 700ms var(--ease-out),transform 160ms var(--ease-out),box-shadow 160ms var(--ease-out);transition-delay:calc(var(--c,0)*85ms + var(--r,0)*16ms),0s,0s}
 .wells.pre button.well{background:var(--plate-empty)}
 .wells.done button.well{transition-delay:0s}
+.wells.filtered button.well{transition:opacity 300ms var(--ease-out),transform 160ms var(--ease-out),box-shadow 160ms var(--ease-out)}
+.wells.filtered button.well:not(.hit){opacity:.14}
+.wells.filtered button.well.hit:not([aria-pressed="true"]){box-shadow:0 0 0 2px rgba(243,246,247,.55)}
+.pf{margin-top:14px;padding:14px 16px 16px;border:1px solid var(--line);border-left:3px solid var(--gold);background:var(--surface)}
+.pf-h{font-family:var(--serif);font-size:22px;line-height:1.2;font-variant-numeric:tabular-nums}
+.pf-h:focus{outline:none}
+.pf-w{font-size:14px;color:var(--ink-2);margin-top:6px;line-height:1.5}
+.pf-a{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:12px}
+.pf-b{font:inherit;font-size:14px;font-weight:600;color:var(--label);background:none;border:1px solid var(--line);padding:8px 12px;cursor:pointer;min-height:40px}
+.pf-b:hover{border-color:var(--label)}
+.pf-l{font-size:14px;font-weight:600;color:var(--label)}
 button.well:hover{transform:scale(1.12)}
 button.well[aria-pressed="true"]{box-shadow:0 0 0 2px var(--navy),0 0 0 4px #F3F6F7}
 button.well:focus-visible{outline:2px solid #F3F6F7;outline-offset:2px}
@@ -731,14 +782,18 @@ body{font-kerning:normal}
   </div>
 </section>{% endif %}
 
-<section class="rel" aria-label="Institutional roles">
+<section class="rel" aria-labelledby="rel-h">
   <div class="wrap">
-    <div class="rel-head"><h2 class="eyebrow">Selected institutional roles</h2></div>
+    <div class="rel-head"><h2 class="eyebrow" id="rel-h">Where I have worked</h2></div>
     <div class="rel-grid">
-      <div class="rel-card"><span class="tag-box">KGH</span><h3>Kenema Government Hospital, Sierra Leone Ministry of Health</h3><div class="role">Deputy Director &amp; Senior Scientific Officer</div><div class="scope">National Lassa and Ebola reference laboratory</div></div>
-      <div class="rel-card"><span class="tag-box">TU</span><h3>Tulane University School of Medicine</h3><div class="role">PhD Candidate, Biomedical Sciences</div><div class="role" style="margin-top:4px">Principal Investigator, NIH/NIAID CREID Pilot award study</div><div class="scope">Survivor and vaccine immunology</div></div>
-      <div class="rel-card"><span class="tag-box">CEPI</span><h3>Coalition for Epidemic Preparedness Innovations</h3><div class="role">Laboratory technical working group co-chair</div><div class="scope">Lassa study across five West African countries</div></div>
-      <div class="rel-card"><span class="tag-box">M&amp;Co</span><h3>Merck &amp; Co.-funded study</h3><div class="role">Co-Investigator</div><div class="scope">Ebola vaccine responses in survivors</div></div>
+      <div class="rel-card"><span class="tag-box">KGH</span><h3>Kenema Government Hospital, Sierra Leone Ministry of Health</h3><div class="role">Deputy Director &amp; Senior Scientific Officer</div><div class="scope">National Lassa and Ebola reference laboratory</div><div class="rl" aria-hidden="true"><span class="rl-y">2009 to 2022</span><span class="rl-t" style="--s:.1;--e:.75"><i></i></span></div></div>
+      <div class="rel-card"><span class="tag-box">TU</span><h3>Tulane University School of Medicine</h3><div class="role">PhD Candidate, Biomedical Sciences</div><div class="role">Principal Investigator, NIH/NIAID CREID Pilot award study</div><div class="role">Co-Investigator, Merck-funded study of Ebola vaccine responses in survivors</div><div class="scope">Survivor and vaccine immunology</div><div class="rl" aria-hidden="true"><span class="rl-y">2022 to now</span><span class="rl-t now" style="--s:.75;--e:.995"><i></i></span></div></div>
+      <div class="rel-card"><span class="tag-box">ETU</span><h3>Eastern Technical University of Sierra Leone</h3><div class="role">Associate Lecturer &amp; Training Coordinator</div><div class="scope">National Diploma in Medical Laboratory Technology; 500+ student research projects supervised</div><div class="rl" aria-hidden="true"><span class="rl-y">2009 to 2022</span><span class="rl-t" style="--s:.1;--e:.75"><i></i></span></div></div>
+    </div>
+    <div class="rel-prog">
+      <div class="rp-k">Programme leadership</div>
+      <div class="rp-t"><span class="tag-box">CEPI</span><div><h3>Enable Lassa Research Programme</h3><div class="rp-m"><span>Funded by CEPI, the Coalition for Epidemic Preparedness Innovations</span><span>Five West African countries, 2019 to 2022</span></div></div></div>
+      <div class="rp-x"><ul class="rp-r"><li>Co-chair, Laboratory Technical Working Community, across the five countries</li><li>Site laboratory lead, Kenema Government Hospital</li></ul><div class="rp-c" role="img" aria-label="Benin, Guinea, Liberia, Nigeria and Sierra Leone, with Sierra Leone marked as my site"><span title="Benin">BEN</span><span title="Guinea">GIN</span><span title="Liberia">LBR</span><span title="Nigeria">NGA</span><span class="me" title="Sierra Leone, Kenema site">SLE</span></div></div>
     </div>
   </div>
 </section>
@@ -827,10 +882,11 @@ body{font-kerning:normal}
       <div class="plate-body">
         <div class="plate-cols" aria-hidden="true">{% for i in (1..12) %}<span>{{ i }}</span>{% endfor %}</div>
         <div class="plate-rows" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span></div>
-        <div class="wells" id="wells" role="group" aria-label="Papers shown as wells on a 96-well plate">{% for p in sel %}<button class="well" type="button" aria-pressed="false" data-link="{{ p.link }}" data-year="{{ p.year | escape }}" data-cite="{{ p.citation | escape }}" aria-label="{{ p.year | escape }}: {{ p.citation | escape }}"></button>{% endfor %}{% for p in mor %}<button class="well" type="button" aria-pressed="false" data-link="{{ p.link }}" data-year="{{ p.year | escape }}" data-cite="{{ p.citation | escape }}" aria-label="{{ p.year | escape }}: {{ p.citation | escape }}"></button>{% endfor %}{% if nempty > 0 %}{% for i in (1..nempty) %}<span class="well" aria-hidden="true"></span>{% endfor %}{% endif %}</div>
+        <div class="wells" id="wells" role="group" aria-label="Papers shown as wells on a 96-well plate">{% for p in sel %}<button class="well" type="button" aria-pressed="false" data-link="{{ p.link }}" data-with="{{ p.with | join: ' ' }}" data-year="{{ p.year | escape }}" data-cite="{{ p.citation | escape }}" aria-label="{{ p.year | escape }}: {{ p.citation | escape }}"></button>{% endfor %}{% for p in mor %}<button class="well" type="button" aria-pressed="false" data-link="{{ p.link }}" data-with="{{ p.with | join: ' ' }}" data-year="{{ p.year | escape }}" data-cite="{{ p.citation | escape }}" aria-label="{{ p.year | escape }}: {{ p.citation | escape }}"></button>{% endfor %}{% if nempty > 0 %}{% for i in (1..nempty) %}<span class="well" aria-hidden="true"></span>{% endfor %}{% endif %}</div>
       </div>
       <figcaption class="plate-read">
         <h3>{{ npub }} papers on a 96-well plate</h3>
+        <div class="pf" id="plateFilt" aria-live="polite" hidden><div class="pf-h" id="pfH" tabindex="-1"></div><p class="pf-w" id="pfW"></p><div class="pf-a"><button type="button" class="pf-b" id="pfAll">Show all papers</button><a class="pf-l" id="pfBack" href="#collaborators">Back to collaborators</a></div></div>
         <p id="plateHelp">Each filled well is one paper from the list below, loaded down the columns from A1 in the same order. Conference abstracts, datasets and earlier preprint versions of published papers are not counted. The colour deepens with the number of citations, the way a stronger signal reads on a plate. Select a well to read it.</p>
         <div id="plateSel" aria-live="polite" hidden><div class="ps-id" id="psId"></div><p class="ps-c" id="psC"></p><p class="ps-n" id="psN"></p><a class="ps-a" id="psA" href="#" target="_blank" rel="noopener">Open the paper <svg class="arrow" style="width:10px"><use href="#ext"/></svg></a></div>
         <div class="plate-scale"><span>0</span><i></i><span id="scaleMax"></span><span class="plate-src"><span class="live-dot" id="plateDot" aria-hidden="true"></span><span id="plateSrc">Citations per paper, OpenAlex, {{ site.data.live.snapshot_date | escape }}</span></span></div>
@@ -851,10 +907,10 @@ body{font-kerning:normal}
   <div class="wrap">
     <div class="sh">
       <div><h2 id="cl-h">Collaborators</h2></div>
-      <p class="lead">Most of my work came out of the Viral Hemorrhagic Fever Consortium, a group of university, government and industry labs working on Lassa fever and Ebola with Kenema Government Hospital. These are the people I worked with most, each with at least one paper we published together.</p>
+      <p class="lead">Most of my work came out of the Viral Hemorrhagic Fever Consortium, a group of university, government and industry labs working on Lassa fever and Ebola with Kenema Government Hospital. These are the people I worked with most. The count on each row is how many of my papers we share; select it to light those papers up on the plate above.</p>
     </div>
     <div class="cl">
-      {% for r in site.data.collaborators.rows %}<div class="cl-row"><h3>{{ r.institution | escape }}</h3><div class="cl-w">{% if r.people != "" and r.people %}<div class="cl-n">{{ r.people | escape }}</div>{% endif %}<p>{{ r.work | escape }}</p>{% if r.note != "" and r.note %}<p class="cl-m">{{ r.note | escape }}</p>{% endif %}{% if r.photo != "" and r.photo %}<figure class="cl-ph"><div class="jf"><img src="{{ r.photo | remove_first: '/' }}" alt="{{ r.photo_alt | escape }}" loading="lazy"></div>{% if r.photo_caption != "" and r.photo_caption %}<figcaption>{{ r.photo_caption | escape }}</figcaption>{% endif %}</figure>{% endif %}</div>{% if r.paper_link != "" and r.paper_link %}<a class="cl-p" href="{{ r.paper_link }}" target="_blank" rel="noopener">{{ r.paper | escape }} <svg class="arrow" style="width:10px"><use href="#ext"/></svg></a>{% else %}<span class="cl-p cl-none"></span>{% endif %}</div>
+      {% assign allp = site.data.publications.selected | concat: site.data.publications.more %}{% for r in site.data.collaborators.rows %}{% assign n = 0 %}{% if r.key %}{% for p in allp %}{% if p.with contains r.key %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}{% endif %}<div class="cl-row"{% if r.key %} id="cl-{{ r.key }}"{% endif %}><h3>{{ r.institution | escape }}</h3><div class="cl-w">{% if r.people != "" and r.people %}<div class="cl-n">{{ r.people | escape }}</div>{% endif %}<p>{{ r.work | escape }}</p>{% if r.note != "" and r.note %}<p class="cl-m">{{ r.note | escape }}</p>{% endif %}{% if r.photo != "" and r.photo %}<figure class="cl-ph"><div class="jf"><img src="{{ r.photo | remove_first: '/' }}" alt="{{ r.photo_alt | escape }}" loading="lazy"></div>{% if r.photo_caption != "" and r.photo_caption %}<figcaption>{{ r.photo_caption | escape }}</figcaption>{% endif %}</figure>{% endif %}</div><div class="cl-r">{% if r.paper_link != "" and r.paper_link %}<a class="cl-p" href="{{ r.paper_link }}" target="_blank" rel="noopener">{{ r.paper | escape }} <svg class="arrow" style="width:10px"><use href="#ext"/></svg></a>{% endif %}{% if r.also and r.also.size > 0 %}<div class="cl-also"><span class="cl-al">Also</span>{% for a in r.also %}<a href="{{ a.link }}" target="_blank" rel="noopener">{{ a.label | escape }}</a>{% endfor %}</div>{% endif %}{% if n > 0 %}<button class="cl-ct" type="button" aria-controls="wells" data-k="{{ r.key }}" data-n="{{ n }}" data-name="{{ r.institution | escape }}" data-who="{% if r.filter_note != "" and r.filter_note %}{{ r.filter_note | escape }}{% endif %}" data-ppl="{{ r.people | escape }}"><span class="mp" aria-hidden="true"></span><span class="cl-cn">{{ n }} {% if n == 1 %}paper{% else %}papers{% endif %} together</span><span class="cl-cs">Show them on the plate</span></button>{% endif %}</div></div>
       {% endfor %}</div>
     <p class="note" style="margin-bottom:88px">Affiliations are given as they were when we worked together, except where the work continues.</p>
   </div>
@@ -935,7 +991,7 @@ body{font-kerning:normal}
       <div><h2 id="xp-h">Experience</h2></div></div>
     <div class="xp">
       <div class="xp-row"><div class="when">2022 to now</div><div><h3>Doctoral Researcher, Biomedical Sciences</h3><div class="org">Tulane University School of Medicine · New Orleans</div><ul><li>Principal Investigator, NIH/NIAID-funded CREID Pilot Program study on Ebola vaccine-induced immunity in survivors, from protocol design through field work in Eastern Sierra Leone.</li><li>Co-Investigator, Merck-funded study comparing survivors' vaccine responses with those of vaccine-naive controls.</li><li>Runs a six-assay immunology panel: ELISA, pseudovirus neutralization, Fc-effector function, MSD, Luminex, and flow cytometry.</li></ul></div></div>
-      <div class="xp-row"><div class="when">2009 to 2022</div><div><h3>Deputy Director &amp; Senior Scientific Officer</h3><div class="org">Kenema Government Hospital Viral Hemorrhagic Fever Laboratory · Sierra Leone Ministry of Health</div><ul><li>Led molecular, serologic, and rapid diagnostic testing at the national VHF reference laboratory; member of the team that confirmed Sierra Leone's first Ebola case in May 2014.</li><li>Managed 7 to 8 laboratory scientists and 2 to 4 laboratory aides. At outbreak peaks the lab processed up to 75 to 100 diagnostic samples a day, with results 4 to 6 hours from receipt, alongside 150 to 300 research samples a week.</li><li>Co-developed and field-validated the Lassa fever RDT and the ReEBOV Ebola RDT, the first rapid Ebola test with FDA and WHO emergency authorization (2015).</li><li>Directed BSL-3/4 operations through Lassa fever, Ebola, and COVID-19; helped establish molecular diagnostics, advanced immunological assays, and viral genomic sequencing; led NGS sequencing at Kenema with the Broad Institute and ACEGID, including Illumina library preparation and sequencing runs at the bench; wrote 100+ protocols and SOPs.</li><li>Led the Kenema site of a three-country evaluation of commercial Lassa IgG and IgM tests against US CDC reference assays (2022); trained staff in Sierra Leone and Liberia, ran ethics, logistics and testing, and analyzed site data for pooled analysis.</li><li>Co-chaired CEPI's laboratory technical working group across five West African countries (2019 to 2021).</li></ul></div></div>
+      <div class="xp-row"><div class="when">2009 to 2022</div><div><h3>Deputy Director &amp; Senior Scientific Officer</h3><div class="org">Kenema Government Hospital Viral Hemorrhagic Fever Laboratory · Sierra Leone Ministry of Health</div><ul><li>Led molecular, serologic, and rapid diagnostic testing at the national VHF reference laboratory; member of the team that confirmed Sierra Leone's first Ebola case in May 2014.</li><li>Managed 7 to 8 laboratory scientists and 2 to 4 laboratory aides. At outbreak peaks the lab processed up to 75 to 100 diagnostic samples a day, with results 4 to 6 hours from receipt, alongside 150 to 300 research samples a week.</li><li>Co-developed and field-validated the Lassa fever RDT and the ReEBOV Ebola RDT, the first rapid Ebola test with FDA and WHO emergency authorization (2015).</li><li>Directed BSL-3/4 operations through Lassa fever, Ebola, and COVID-19; helped establish molecular diagnostics, advanced immunological assays, and viral genomic sequencing; led NGS sequencing at Kenema with the Broad Institute and ACEGID, including Illumina library preparation and sequencing runs at the bench; wrote 100+ protocols and SOPs.</li><li>Led the Kenema site of a three-country evaluation of commercial Lassa IgG and IgM tests against US CDC reference assays (2022); trained staff in Sierra Leone and Liberia, ran ethics, logistics and testing, and analyzed site data for pooled analysis.</li><li>Led the Kenema site laboratory for the CEPI-funded Enable Lassa study and co-chaired its Laboratory Technical Working Community across five West African countries (2019 to 2022).</li></ul></div></div>
       <div class="xp-row"><div class="when">2009 to 2022</div><div><h3>Associate Lecturer &amp; Training Coordinator</h3><div class="org">Eastern Technical University of Sierra Leone · concurrent</div><ul><li>Coordinated and taught the National Diploma in Medical Laboratory Technology, taught microbiology on the State Registered Nursing program, and supervised 500+ student research projects.</li></ul></div></div>
       <div class="xp-row"><div class="when">2007 to 2012</div><div><h3>Laboratory Technician &amp; Microbiology Lab Lead</h3><div class="org">Eastern Region Referral Clinical Laboratory, Kenema Government Hospital</div><ul><li>Clinical microbiology, parasitology, and hematology testing for the region's referral hospital, and Lassa sample referral training for peripheral health staff.</li><li>Kept routine clinical results within 2 to 4 hours and culture results within 24 to 48 hours; trained and supervised 10 to 25 new staff and trainees each semester.</li></ul></div></div>
     </div>
@@ -1279,6 +1335,33 @@ body{font-kerning:normal}
   }else if(wellsBox){wellsBox.classList.add('done');}
   paintPlate();
 
+  /* collaborator counts light their papers on the plate */
+  var pf=$('plateFilt');
+  function filt(b){
+    if(!wellsBox||!pf)return;
+    var k=b.getAttribute('data-k'), n=b.getAttribute('data-n');
+    wellsBox.classList.remove('pre'); wellsBox.classList.add('done','filtered');
+    wells.forEach(function(w){w.classList.toggle('hit',(' '+(w.getAttribute('data-with')||'')+' ').indexOf(' '+k+' ')>-1);});
+    $('pfH').textContent=n+(n==='1'?' paper':' papers')+' with '+b.getAttribute('data-name');
+    var who=b.getAttribute('data-who'), ppl=(b.getAttribute('data-ppl')||'').split(', ').filter(Boolean);
+    if(!who&&ppl.length)who='Papers with '+(ppl.length>1?ppl.slice(0,-1).join(', ')+' or '+ppl[ppl.length-1]:ppl[0])+' among the authors.';
+    $('pfW').textContent=who||'';
+    $('pfBack').href='#cl-'+k; pf.hidden=false;
+    $('plateFig').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+    setTimeout(function(){try{$('pfH').focus({preventScroll:true});}catch(e){$('pfH').focus();}},reduce?0:500);
+  }
+  function unfilt(){
+    if(!wellsBox||!pf)return;
+    wellsBox.classList.remove('filtered'); wells.forEach(function(w){w.classList.remove('hit');}); pf.hidden=true;
+    if(wells.length)(picked>-1?wells[picked]:wells[0]).focus();
+  }
+  [].forEach.call(document.querySelectorAll('.cl-ct'),function(b){
+    var k=' '+b.getAttribute('data-k')+' ', mp=b.querySelector('.mp'), s='';
+    if(mp){for(var i=0;i<96;i++){var w=wells[i];s+=w?'<i class="'+((' '+(w.getAttribute('data-with')||'')+' ').indexOf(k)>-1?'h':'f')+'"></i>':'<i></i>';}mp.innerHTML=s;}
+    b.addEventListener('click',function(){filt(b);});
+  });
+  if($('pfAll'))$('pfAll').addEventListener('click',unfilt);
+
   /* live figures: OpenAlex for citations and newest papers, WHO for outbreak notices.
      Everything on the page already shows a saved figure; these calls only replace it when they succeed. */
   var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
@@ -1332,7 +1415,7 @@ body{font-kerning:normal}
   }
 
   /* content rises in the first time it is seen; only what starts below the fold waits */
-  var RV=['.sh h2','.sh .lead','.rel-head','.rel-card','.rows .row','.fw .tabs','.fw .panel','.stat','.live-line','.recs .rec','.plate-read','.newest','.pubs .pub','.more-btn','.cl-row','.prof','.cov-h','.cov a','.about .prose p','.glance div','.three-h','.xp-row','.talk','.more-talks div','.jwrap h3.col','.jwrap .li','.who-src','.dl','.cta-top h2','.cta-top .btn','.reach div','#msgForm','.foot>div'];
+  var RV=['.sh h2','.sh .lead','.rel-head','.rel-card','.rel-prog','.rows .row','.fw .tabs','.fw .panel','.stat','.live-line','.recs .rec','.plate-read','.newest','.pubs .pub','.more-btn','.cl-row','.prof','.cov-h','.cov a','.about .prose p','.glance div','.three-h','.xp-row','.talk','.more-talks div','.jwrap h3.col','.jwrap .li','.who-src','.dl','.cta-top h2','.cta-top .btn','.reach div','#msgForm','.foot>div'];
   if(!reduce&&'IntersectionObserver' in window){
     var fold=window.innerHeight, waiting=[];
     document.querySelectorAll(RV.join(',')).forEach(function(el){

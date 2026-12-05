@@ -146,6 +146,7 @@ content:
           - { name: year, label: Year, type: string }
           - { name: citation, label: Citation (keep "Momoh M." so it is bolded), type: text }
           - { name: link, label: DOI link, type: string }
+          - { name: with, label: Collaborator keys that share this paper (from Collaborators), type: string, list: true }
       - name: more
         label: More papers (behind the Show more button)
         type: object
@@ -154,6 +155,7 @@ content:
           - { name: year, label: Year, type: string }
           - { name: citation, label: Citation, type: text }
           - { name: link, label: DOI link, type: string }
+          - { name: with, label: Collaborator keys that share this paper (from Collaborators), type: string, list: true }
   - name: research_record
     label: Research record numbers
     type: file
@@ -192,6 +194,7 @@ content:
         list: true
         fields:
           - { name: institution, label: Institution, type: string }
+          - { name: key, label: Short key (links papers to this row), type: string }
           - { name: people, label: People, type: string }
           - { name: work, label: What we did together, type: text }
           - { name: paper, label: Paper (short form), type: string }
@@ -200,6 +203,14 @@ content:
           - { name: photo, label: Photo (optional), type: image }
           - { name: photo_alt, label: Photo description for screen readers, type: string }
           - { name: photo_caption, label: Photo caption, type: string }
+          - { name: filter_note, label: Line shown under the plate when this row's count is selected (optional), type: text }
+          - name: also
+            label: Also (up to two more papers)
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Paper (short form), type: string }
+              - { name: link, label: Paper link, type: string }
   - name: questions
     label: Questions I'm often asked
     type: file

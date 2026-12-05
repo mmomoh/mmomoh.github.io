@@ -1,69 +1,109 @@
 # Collaborators: one row per institution. Leave paper and paper_link empty when there is no paper. Photo is optional.
+# key links the row to papers in publications.yml (their "with" list). also is up to two further papers.
+# filter_note replaces the line shown under the plate when the row's count is selected (optional).
 rows:
 - institution: Kenema Government Hospital, Sierra Leone
+  key: kgh
   people: Augustine Goba, Donald Grant, Sheik Humarr Khan
   work: The laboratory and clinical teams of the Lassa fever program, where most of this work was done.
   paper: Gire et al., Science 2014
   paper_link: https://doi.org/10.1126/science.1259657
   note: Sheik Humarr Khan led the hospital's Lassa fever program and died of Ebola in July 2014. He and four other Kenema co-authors of our 2014 Science paper died before it was published.
 - institution: Tulane University School of Medicine
-  people: Robert Garry, John Schieffelin, James Robinson
-  work: The Lassa fever program, clinical research and human monoclonal antibodies. Tulane is now where I am doing my PhD.
+  key: tulane
+  people: Robert Garry, John Schieffelin, James Robinson, Nell Bond, Dan Bausch
+  work: The Lassa fever program, clinical research, human monoclonal antibodies and Ebola survivor immunology. Tulane is now where I am doing my PhD.
   paper: Schieffelin et al., NEJM 2014
   paper_link: https://doi.org/10.1056/NEJMoa1411680
-  note: ''
+  note: Dan Bausch was in Tulane's Department of Tropical Medicine when we first worked together, and we kept working together after he left Tulane.
+  also:
+  - label: Bond et al., J Infect Dis 2024
+    link: https://doi.org/10.1093/infdis/jiae155
 - institution: Zalgen Labs
+  key: zalgen
   people: Matt Boisen, Luis Branco
   work: The Ebola and Lassa rapid tests and recombinant antigen assays we validated at Kenema.
   paper: Boisen et al., J Infect Dis 2016
   paper_link: https://doi.org/10.1093/infdis/jiw261
   note: ''
+  also:
+  - label: Boisen et al., Sci Rep 2018
+    link: https://doi.org/10.1038/s41598-018-24246-w
 - institution: Broad Institute of MIT and Harvard
+  key: broad
   people: Pardis Sabeti
-  work: Ebola and Lassa genome sequencing, and later CRISPR-based diagnostics for both viruses.
+  work: Ebola and Lassa genome sequencing and genomic epidemiology, human genetics of fatal Lassa fever, and CRISPR-based diagnostics for both viruses.
   paper: Barnes et al., Nat Commun 2020
   paper_link: https://doi.org/10.1038/s41467-020-17994-9
   note: ''
+  also:
+  - label: Kotliar et al., Nat Microbiol 2024
+    link: https://doi.org/10.1038/s41564-023-01589-3
+  - label: Shin, Momoh et al., medRxiv 2026 (preprint, co-first author)
+    link: https://www.medrxiv.org/content/10.64898/2026.10.26.26366557v1
 - institution: Scripps Research
+  key: scripps
   people: Kristian Andersen, Kathryn Hastie, Michael Oldstone
-  work: Lassa virus genomics, and structural work on the Lassa glycoprotein.
+  work: Lassa virus genomics and ecology, T cell immunity in Ebola and Lassa survivors, and structural work on the Lassa glycoprotein.
   paper: Andersen et al., Cell 2015
   paper_link: https://doi.org/10.1016/j.cell.2015.07.020
   note: ''
+  also:
+  - label: Sakabe et al., PNAS 2018
+    link: https://doi.org/10.1073/pnas.1806200115
+  - label: Klitting et al., Nat Commun 2022
+    link: https://doi.org/10.1038/s41467-022-33112-3
   photo: /assets/img/scripps2019_andersen.webp
   photo_alt: Mambu Momoh with Kristian Andersen outside the Scripps Translational Science Institute in La Jolla
   photo_caption: With Kristian Andersen at Scripps Research in La Jolla, 2019, when I was a visiting scientist there
 - institution: La Jolla Institute for Immunology
+  key: lji
   people: Erica Ollmann Saphire
   work: Structural and antibody work on the Lassa and Ebola glycoproteins. We started working together when her lab was at Scripps Research, and we still do.
   paper: Robinson et al., Nat Commun 2016
   paper_link: https://doi.org/10.1038/ncomms11544
   note: ''
 - institution: University of Texas Medical Branch
+  key: utmb
   people: Robert Cross, Thomas Geisbert, Chad Mire
   work: Antibody therapy studies for Lassa fever, and analytical validation of the Ebola rapid test.
   paper: Mire et al., Nature Medicine 2017
   paper_link: https://doi.org/10.1038/nm.4396
   note: ''
 - institution: ACEGID, Redeemer's University, Nigeria
+  key: acegid
   people: Christian Happi
   work: Genomic sequencing training, and Lassa virus genomics in Nigeria and Sierra Leone.
   paper: Siddle et al., NEJM 2018
   paper_link: https://doi.org/10.1056/NEJMoa1804498
   note: ''
 - institution: Ragon Institute of MGH, MIT and Harvard; Washington State University
+  key: ragon
   people: Galit Alter, Bronwyn Gunn
   work: Fc-effector functions of antibodies in Ebola survivors.
   paper: Gunn et al., Immunity 2021
   paper_link: https://doi.org/10.1016/j.immuni.2021.03.009
   note: ''
+- institution: CEPI Enable Lassa Research Programme
+  key: enable
+  people: Enable 1.0 project investigators in Benin, Guinea, Liberia, Nigeria and Sierra Leone
+  work: A cohort study of Lassa fever incidence, funded by CEPI. I led the laboratory at the Kenema site and co-chaired the Laboratory Technical Working Community across the five countries, 2019 to 2022.
+  paper: Enable 1.0 Consortium, Lancet Glob Health 2026
+  paper_link: https://doi.org/10.1016/S2214-109X(26)00090-2
+  note: ''
+  filter_note: The programme's study protocol and its first results paper.
+  also:
+  - label: Penfold et al., PLoS ONE 2023 (study protocol)
+    link: https://doi.org/10.1371/journal.pone.0283643
 - institution: US CDC, Special Pathogens Branch, Atlanta
+  key: cdc
   people: ''
   work: Training in Lassa fever IgM and IgG ELISA serology, 2019.
   paper: ''
   paper_link: ''
   note: ''
 - institution: UC San Diego
+  key: ucsd
   people: Virgil Woods
   work: Fellow member of the Viral Hemorrhagic Fever Consortium.
   paper: ''
