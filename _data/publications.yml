@@ -29,7 +29,7 @@ selected:
 - year: '2020'
   citation: Barnes K.G., Lachenauer A.E., Nitido A., et al., Momoh M., et al. Deployable CRISPR-Cas13a Diagnostic Tools to Detect and Report Ebola and Lassa Virus Cases in Real-Time. Nature Communications 11, 4131, 2020.
   link: https://doi.org/10.1038/s41467-020-17994-9
-  with: [kgh, tulane, zalgen, broad, acegid]
+  with: [kgh, tulane, zalgen, broad, acegid, scripps]
 - year: '2025'
   citation: 'Smither A.R., Koninga J., Kanneh F.B., et al., Momoh M., et al. Evaluation of Antigen and Antibody Assays for Surveillance of Lassa Virus in Peri-Domestic Rodents in Southeastern Sierra Leone: A Cross-Sectional Study. The Lancet Microbe 6, 101188, 2025.'
   link: https://doi.org/10.1016/j.lanmic.2025.101188
@@ -102,7 +102,7 @@ more:
 - year: '2020'
   citation: Horton L.E., Cross R.W., Hartnett J.N., et al., Momoh M., et al. Endotheliopathy and Platelet Dysfunction as Hallmarks of Fatal Lassa Fever. Emerging Infectious Diseases 26(11), 2020.
   link: https://doi.org/10.3201/eid2611.191694
-  with: [kgh, tulane, utmb]
+  with: [kgh, tulane, utmb, scripps]
 - year: '2020'
   citation: LaVergne S.M., Sakabe S., Kanneh L., Momoh M., et al. Ebola-Specific CD8+ and CD4+ T-Cell Responses in Sierra Leonean Ebola Virus Survivors With or Without Post-Ebola Sequelae. The Journal of Infectious Diseases, 2020.
   link: https://doi.org/10.1093/infdis/jiaa268

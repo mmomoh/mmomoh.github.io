@@ -15,14 +15,14 @@ rows:
   work: The Lassa fever program, clinical research, human monoclonal antibodies and Ebola survivor immunology. Tulane is now where I am doing my PhD.
   paper: Schieffelin et al., NEJM 2014
   paper_link: https://doi.org/10.1056/NEJMoa1411680
-  note: Dan Bausch was in Tulane's Department of Tropical Medicine when we first worked together, and we kept working together after he left Tulane.
+  note: Dan Bausch led Tulane's research program at the time, and we worked together on many projects and on capacity building.
   also:
   - label: Bond et al., J Infect Dis 2024
     link: https://doi.org/10.1093/infdis/jiae155
 - institution: Zalgen Labs
   key: zalgen
-  people: Matt Boisen, Luis Branco
-  work: The Ebola and Lassa rapid tests and recombinant antigen assays we validated at Kenema.
+  people: Luis Branco, Matt Boisen
+  work: The Ebola and Lassa rapid tests and recombinant antigen and antibody assays we developed together and validated at Kenema.
   paper: Boisen et al., J Infect Dis 2016
   paper_link: https://doi.org/10.1093/infdis/jiw261
   note: ''
@@ -43,7 +43,7 @@ rows:
     link: https://www.medrxiv.org/content/10.64898/2026.10.26.26366557v1
 - institution: Scripps Research
   key: scripps
-  people: Kristian Andersen, Kathryn Hastie, Michael Oldstone
+  people: Kristian Andersen, Michael Oldstone, Brian Sullivan, Kathryn Hastie, Bryan Briney
   work: Lassa virus genomics and ecology, T cell immunity in Ebola and Lassa survivors, and structural work on the Lassa glycoprotein.
   paper: Andersen et al., Cell 2015
   paper_link: https://doi.org/10.1016/j.cell.2015.07.020
@@ -70,16 +70,16 @@ rows:
   paper: Mire et al., Nature Medicine 2017
   paper_link: https://doi.org/10.1038/nm.4396
   note: ''
-- institution: ACEGID, Redeemer's University, Nigeria
+- institution: ACEGID, now the Institute of Genomics and Global Health, Redeemer's University, Nigeria
   key: acegid
   people: Christian Happi
-  work: Genomic sequencing training, and Lassa virus genomics in Nigeria and Sierra Leone.
+  work: Genomic epidemiology, sequencing training, and the genomics of Lassa and other emerging viruses in Nigeria and Sierra Leone.
   paper: Siddle et al., NEJM 2018
   paper_link: https://doi.org/10.1056/NEJMoa1804498
   note: ''
 - institution: Ragon Institute of MGH, MIT and Harvard; Washington State University
   key: ragon
-  people: Galit Alter, Bronwyn Gunn
+  people: Bronwyn Gunn, Galit Alter
   work: Fc-effector functions of antibodies in Ebola survivors.
   paper: Gunn et al., Immunity 2021
   paper_link: https://doi.org/10.1016/j.immuni.2021.03.009
@@ -101,7 +101,7 @@ rows:
 - institution: US CDC, Special Pathogens Branch, Atlanta
   key: cdc
   people: ''
-  work: Training in Lassa fever IgM and IgG ELISA serology, 2019.
+  work: The 2014 Ebola outbreak response, and training in Lassa fever IgM and IgG ELISA serology in 2019.
   paper: ''
   paper_link: ''
   note: ''
