@@ -3,7 +3,7 @@ entries:
 - date: November 2026
   title: Presented at ASTMH 2026, abstract 6200
   text: Decade-Long Antigen-Resolved and Functional Antibody Trajectories Among Ebola Virus Survivors, Household Contacts, and Community Controls in Eastern Sierra Leone, presented on 19 November at Gaylord National Harbor, Maryland. Preliminary and not yet peer reviewed.
-  image: /assets/img/astmh26_hall.jpg
+  image: /assets/img/astmh26_hall.webp
   image_alt: Mambu Momoh under the Welcome to TropMed26 arch at the entrance to the ASTMH exhibition hall
 - date: November 2026
   title: Ebola virus RNA in the eye, nine years after illness
@@ -44,7 +44,7 @@ entries:
 - date: October 2025
   title: Standardizing the Ebola IgG test behind the ten-year study
   text: 'A poster at the Tulane Biomedical Sciences Graduate Program Retreat, "Standardization of Ebola Virus GP IgG ELISA to Quantify Longitudinal Humoral Immunity in EVD Survivors in Sierra Leone". Before antibody levels can be compared across ten years of samples, the test has to read the same way every time. We built calibrators from survivor sera and from monoclonal antibodies, checked the assay for linearity, limits of detection and quantitation, dilutional parallelism and precision, and now report results in relative units per mL. Preliminary and not yet peer reviewed.'
-  image: /assets/img/retreat25_poster.jpg
+  image: /assets/img/retreat25_poster.webp
   image_alt: Mambu Momoh beside his poster at the Tulane Biomedical Sciences Graduate Program Retreat, the results blurred because they are not yet published
 - date: September 2025
   title: Comparing Lassa antibody tests across three countries
@@ -59,10 +59,10 @@ entries:
   image: ''
   image_alt: ''
   images:
-  - src: /assets/img/astmh24_group.jpg
+  - src: /assets/img/astmh24_group.webp
     alt: Mambu Momoh with members of the Schieffelin lab and research group at the ASTMH 2024 annual meeting
     caption: The Schieffelin lab and our research group
-  - src: /assets/img/astmh24_meeting.jpg
+  - src: /assets/img/astmh24_meeting.webp
     alt: Mambu Momoh with fellow PhD students in front of the ASTMH 2024 Annual Meeting sign in New Orleans
     caption: ASTMH 2024 Annual Meeting, New Orleans
 - date: '2024'
@@ -76,9 +76,9 @@ entries:
   image: ''
   image_alt: ''
   images:
-  - src: /assets/img/astmh23_lassa.jpg
+  - src: /assets/img/astmh23_lassa.webp
     alt: Mambu Momoh pointing to his poster on Lassa fever vaccine seroepidemiology at ASTMH 2023
     caption: Lassa fever vaccine seroepidemiology
-  - src: /assets/img/astmh23_ebola.jpg
+  - src: /assets/img/astmh23_ebola.webp
     alt: Mambu Momoh pointing to his poster on Ebola neutralizing antibody two years after illness at ASTMH 2023
     caption: Ebola neutralizing antibody at two years
