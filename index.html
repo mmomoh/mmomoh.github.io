@@ -6,14 +6,14 @@ layout: null
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Mambu Momoh, biomedical scientist working on diagnostics, genomic epidemiology, and immunology for Ebola, Lassa fever and other emerging infectious diseases.">
+<meta name="description" content="Mambu Momoh, biomedical scientist working on diagnostics, surveillance, immunology, and therapeutics for Ebola, Lassa fever and other emerging infectious diseases.">
 <meta property="og:title" content="Mambu Momoh | Biomedical Scientist, Diagnostics and Immunology">
 <meta property="og:description" content="Biomedical scientist: outbreak diagnostics, survivor immunology and vaccine research. Kenema Government Hospital and Tulane University.">
 <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}/">
 <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/assets/img/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Mambu Momoh, biomedical scientist. Diagnostics, genomic epidemiology, and immunology for Ebola, Lassa fever and other emerging infectious diseases.">
+<meta property="og:image:alt" content="Mambu Momoh, biomedical scientist. Diagnostics, surveillance, immunology, and therapeutics for Ebola, Lassa fever and other emerging infectious diseases.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0A1822">
 <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}/">
@@ -764,7 +764,7 @@ body{font-kerning:normal}
       </a>
       <a class="row" href="#research">
         <div class="yr">2022 to now</div>
-        <div><div class="eyebrow">Tulane University · NIH/NIAID</div><h3>Immunity in Ebola survivors</h3><p>My dissertation in Dr. John Schieffelin's lab follows 155 Ebola survivors and 383 of their household contacts over close to ten years, asking how long protection lasts. They come from a wider cohort of 379 survivors and 1,055 household contacts in Eastern Sierra Leone. The results are preliminary and not yet peer reviewed. As Principal Investigator on an NIH-funded CREID Pilot award study, I also measure how survivors respond when they are vaccinated.</p></div>
+        <div><div class="eyebrow">Tulane University · NIH/NIAID</div><h3>Immunity in Ebola survivors</h3><p>My dissertation in Dr. John Schieffelin's lab follows 155 Ebola survivors and 383 of their household contacts over a decade, asking how long protection lasts. They come from a wider cohort of 379 survivors and 1,055 household contacts in Eastern Sierra Leone. The results are preliminary and not yet peer reviewed. As Principal Investigator on an NIH-funded CREID Pilot award study, I also measure how survivors respond when they are vaccinated.</p></div>
         <div class="side"><span>PI · CREID Pilot award</span><svg class="arrow"><use href="#arr"/></svg></div>
       </a>
       <a class="row" href="https://doi.org/10.1016/j.lanmic.2025.101188" target="_blank" rel="noopener">
@@ -851,7 +851,7 @@ body{font-kerning:normal}
   <div class="wrap">
     <div class="sh">
       <div><h2 id="cl-h">Collaborators</h2></div>
-      <p class="lead">Most of my work came out of the Viral Hemorrhagic Fever Consortium, a group of university, government and industry labs working on Lassa fever and Ebola with Kenema Government Hospital. These are the people I worked with most, each with one paper we published together.</p>
+      <p class="lead">Most of my work came out of the Viral Hemorrhagic Fever Consortium, a group of university, government and industry labs working on Lassa fever and Ebola with Kenema Government Hospital. These are the people I worked with most, each with at least one paper we published together.</p>
     </div>
     <div class="cl">
       {% for r in site.data.collaborators.rows %}<div class="cl-row"><h3>{{ r.institution | escape }}</h3><div class="cl-w">{% if r.people != "" and r.people %}<div class="cl-n">{{ r.people | escape }}</div>{% endif %}<p>{{ r.work | escape }}</p>{% if r.note != "" and r.note %}<p class="cl-m">{{ r.note | escape }}</p>{% endif %}{% if r.photo != "" and r.photo %}<figure class="cl-ph"><div class="jf"><img src="{{ r.photo | remove_first: '/' }}" alt="{{ r.photo_alt | escape }}" loading="lazy"></div>{% if r.photo_caption != "" and r.photo_caption %}<figcaption>{{ r.photo_caption | escape }}</figcaption>{% endif %}</figure>{% endif %}</div>{% if r.paper_link != "" and r.paper_link %}<a class="cl-p" href="{{ r.paper_link }}" target="_blank" rel="noopener">{{ r.paper | escape }} <svg class="arrow" style="width:10px"><use href="#ext"/></svg></a>{% else %}<span class="cl-p cl-none"></span>{% endif %}</div>
