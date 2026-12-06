@@ -1424,7 +1424,7 @@ body{font-kerning:normal}
       if(el.closest('.exp,#plateFig .plate-body'))return;
       if(el.getBoundingClientRect().top>fold){el.classList.add('rv','rvx');waiting.push(el);}
     });
-    var show=function(list){
+    var reveal=function(list){
       list.sort(function(a,b){return a.compareDocumentPosition(b)&Node.DOCUMENT_POSITION_FOLLOWING?-1:1;});
       list.forEach(function(el,k){
         if(!el.classList.contains('rv'))return;
@@ -1436,7 +1436,7 @@ body{font-kerning:normal}
       waiting=waiting.filter(function(el){return el.classList.contains('rv');});
     };
     var rio=new IntersectionObserver(function(es){
-      show(es.filter(function(e){return e.isIntersecting;}).map(function(e){return e.target;}));
+      reveal(es.filter(function(e){return e.isIntersecting;}).map(function(e){return e.target;}));
     },{rootMargin:'0px 0px -8% 0px'});
     waiting.forEach(function(el){rio.observe(el);});
     /* a fast flick or a menu jump can carry the reader past content before the observer sees it:
@@ -1444,7 +1444,7 @@ body{font-kerning:normal}
     sweepRv=function(){
       if(!waiting.length)return;
       var vh=window.innerHeight, atEnd=window.innerHeight+window.scrollY>=root.scrollHeight-4;
-      show(waiting.filter(function(el){return atEnd||el.getBoundingClientRect().top<vh*0.92;}));
+      reveal(waiting.filter(function(el){return atEnd||el.getBoundingClientRect().top<vh*0.92;}));
     };
     window.addEventListener('load',sweepRv); window.addEventListener('hashchange',function(){setTimeout(sweepRv,60);});
   }
