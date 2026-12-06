@@ -879,7 +879,7 @@ body{font-kerning:normal}
       <div><h2 id="pub-h">Publications</h2></div>
       <p class="lead">The full, current list lives on <a href="https://scholar.google.com/citations?user=mCrGTx0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>, <a href="https://orcid.org/0000-0001-7091-1027" target="_blank" rel="noopener">ORCID</a> and <a href="https://www.researchgate.net/profile/Mambu-Momoh-2" target="_blank" rel="noopener">ResearchGate</a>.</p>
     </div>
-    {% assign sel = site.data.publications.selected %}{% assign mor = site.data.publications.more %}{% assign npub = sel.size | plus: mor.size %}{% assign nempty = 96 | minus: npub %}
+    {% assign sel = site.data.publications.selected %}{% assign mor = site.data.publications.more %}{% assign npub = sel.size | plus: mor.size %}{% assign nempty = 96 | minus: npub %}{% assign npre = 0 %}{% for p in sel %}{% if p.citation contains 'medRxiv' %}{% assign npre = npre | plus: 1 %}{% endif %}{% endfor %}{% for p in mor %}{% if p.citation contains 'medRxiv' %}{% assign npre = npre | plus: 1 %}{% endif %}{% endfor %}{% assign npaper = npub | minus: npre %}
     <figure class="platefig" id="plateFig">
       <div class="plate-body">
         <div class="plate-cols" aria-hidden="true">{% for i in (1..12) %}<span>{{ i }}</span>{% endfor %}</div>
@@ -887,9 +887,9 @@ body{font-kerning:normal}
         <div class="wells" id="wells" role="group" aria-label="Papers shown as wells on a 96-well plate">{% for p in sel %}<button class="well" type="button" aria-pressed="false" data-link="{{ p.link }}" data-with="{{ p.with | join: ' ' }}" data-year="{{ p.year | escape }}" data-cite="{{ p.citation | escape }}" aria-label="{{ p.year | escape }}: {{ p.citation | escape }}"></button>{% endfor %}{% for p in mor %}<button class="well" type="button" aria-pressed="false" data-link="{{ p.link }}" data-with="{{ p.with | join: ' ' }}" data-year="{{ p.year | escape }}" data-cite="{{ p.citation | escape }}" aria-label="{{ p.year | escape }}: {{ p.citation | escape }}"></button>{% endfor %}{% if nempty > 0 %}{% for i in (1..nempty) %}<span class="well" aria-hidden="true"></span>{% endfor %}{% endif %}</div>
       </div>
       <figcaption class="plate-read">
-        <h3>{{ npub }} papers on a 96-well plate</h3>
+        <h3>{{ npaper }} papers{% if npre == 1 %} and a preprint{% elsif npre > 1 %} and {{ npre }} preprints{% endif %} on a 96-well plate</h3>
         <div class="pf" id="plateFilt" aria-live="polite" hidden><div class="pf-h" id="pfH" tabindex="-1"></div><p class="pf-w" id="pfW"></p><div class="pf-a"><button type="button" class="pf-b" id="pfAll">Show all papers</button><a class="pf-l" id="pfBack" href="#collaborators">Back to collaborators</a></div></div>
-        <p id="plateHelp">Each filled well is one paper from the list below, loaded down the columns from A1 in the same order. Conference abstracts, datasets and earlier preprint versions of published papers are not counted. The colour deepens with the number of citations, the way a stronger signal reads on a plate. Select a well to read it.</p>
+        <p id="plateHelp">Each filled well is one paper from the list below, loaded down the columns from A1 in the same order. Conference abstracts, datasets and earlier preprint versions of published papers are not counted. The preprint is included because it has no published version yet. The colour deepens with the number of citations, the way a stronger signal reads on a plate. Select a well to read it.</p>
         <div id="plateSel" aria-live="polite" hidden><div class="ps-id" id="psId"></div><p class="ps-c" id="psC"></p><p class="ps-n" id="psN"></p><a class="ps-a" id="psA" href="#" target="_blank" rel="noopener">Open the paper <svg class="arrow" style="width:10px"><use href="#ext"/></svg></a></div>
         <div class="plate-scale"><span>0</span><i></i><span id="scaleMax"></span><span class="plate-src"><span class="live-dot" id="plateDot" aria-hidden="true"></span><span id="plateSrc">Citations per paper, OpenAlex, {{ site.data.live.snapshot_date | escape }}</span></span></div>
       </figcaption>
