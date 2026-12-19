@@ -11,6 +11,7 @@ content:
     fields:
       - { name: hero_line, label: Line under your name, type: text }
       - { name: hero_text, label: Introduction paragraph, type: text }
+      - { name: hero_facts, label: "Facts under the introduction (labels from the About facts list, in order)", type: string, list: true }
       - { name: email_for_messages, label: Email that receives messages from the contact form, type: string }
       - name: contact
         label: Contact rows
@@ -68,6 +69,26 @@ content:
             fields:
               - { name: label, label: Short citation, type: string }
               - { name: link, label: Link, type: string }
+  - name: methods
+    label: Methods (what you can run, and where)
+    type: file
+    path: _data/methods.yml
+    fields:
+      - { name: intro, label: Line under the heading, type: text }
+      - name: groups
+        label: Groups, in order
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Group heading, type: string }
+          - { name: note, label: Short note under the heading (optional), type: string }
+          - name: methods
+            label: Methods
+            type: object
+            list: true
+            fields:
+              - { name: method, label: Method, type: string }
+              - { name: where, label: Where you used it (optional), type: string }
   - name: live
     label: Live figures and feeds
     type: file
