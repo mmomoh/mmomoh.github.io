@@ -4,8 +4,7 @@ layout: null
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+{% include head.html %}
 <meta name="description" content="Mambu Momoh, biomedical scientist working on diagnostics, surveillance, immunology, and therapeutics for Ebola, Lassa fever and other emerging infectious diseases.">
 <meta property="og:title" content="Mambu Momoh | Biomedical Scientist, Diagnostics and Immunology">
 <meta property="og:description" content="Biomedical scientist: outbreak diagnostics, survivor immunology and vaccine research. Kenema Government Hospital and Tulane University.">
@@ -15,539 +14,19 @@ layout: null
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Mambu Momoh, biomedical scientist. Diagnostics, surveillance, immunology, and therapeutics for Ebola, Lassa fever and other emerging infectious diseases.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0F3B2F">
 <link rel="canonical" href="{{ site.url }}{{ site.baseurl }}/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%230F3B2F'/%3E%3Ctext x='32' y='42' font-size='27' font-weight='700' text-anchor='middle' fill='%23FFFFFF' font-family='Helvetica,Arial,sans-serif'%3EMM%3C/text%3E%3C/svg%3E">
-<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}
-/* photo viewer */
-.lb-t{cursor:zoom-in}
-.lb-t:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
-html:has(dialog.lb[open]){overflow:hidden}
-dialog.lb{border:0;padding:0;margin:0;max-width:none;max-height:none;width:100vw;height:100vh;height:100dvh;background:transparent;color:#EEF2F3;overflow:hidden}
-dialog.lb::backdrop{background:rgba(8,20,16,.96)}
-.lb-fig{margin:0;position:absolute;inset:64px 84px 56px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}
-.lb-fig img{display:block;max-width:100%;max-height:calc(100% - 48px);width:auto;height:auto;object-fit:contain;box-shadow:0 24px 70px rgba(0,0,0,.5)}
-.lb-fig figcaption{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;justify-content:center;max-width:72ch;text-align:center;font-size:14px;line-height:1.5;color:#D9E0E4}
-.lb-n{font-size:13px;font-weight:600;color:#A8D0F5;white-space:nowrap}
-dialog.lb button{position:absolute;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.26);color:#EEF2F3;cursor:pointer;transition:border-color 200ms var(--ease-out),background 200ms var(--ease-out)}
-dialog.lb button:hover{border-color:#A8D0F5;background:rgba(168,208,245,.12)}
-dialog.lb button:focus-visible{outline:2px solid #A8D0F5;outline-offset:3px}
-dialog.lb button[hidden]{display:none}
-.lb-x{top:14px;right:16px}
-.lb-p,.lb-nx{top:50%;margin-top:-23px}
-.lb-p{left:18px}.lb-nx{right:18px}
-dialog.lb.in .lb-fig{animation:lbIn 280ms var(--ease-out)}
-@keyframes lbIn{from{opacity:0;transform:scale(.975)}to{opacity:1;transform:none}}
-@media(max-width:700px){.lb-fig{inset:64px 12px 84px}.lb-p,.lb-nx{top:auto;bottom:18px;margin:0}.lb-p{left:calc(50% - 58px)}.lb-nx{right:calc(50% - 58px)}}
-@media (prefers-reduced-motion:reduce){dialog.lb.in .lb-fig{animation:none}}
-</style>
 <title>Mambu Momoh | Biomedical Scientist, Diagnostics and Immunology</title>
-<script>try{var t=localStorage.getItem('mm-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Mambu Momoh","url":"{{ site.url }}{{ site.baseurl }}/","image":"{{ site.url }}{{ site.baseurl }}/assets/img/headshot.jpg","jobTitle":"Biomedical scientist","description":{{ site.description | jsonify }},"affiliation":{"@type":"CollegeOrUniversity","name":"Tulane University School of Medicine"},"knowsAbout":["Ebola virus disease","Lassa fever","Rapid diagnostic tests","Vaccine immunology","Genomic surveillance","Outbreak response"],"sameAs":["https://www.linkedin.com/in/mambumomoh/","https://scholar.google.com/citations?user=mCrGTx0AAAAJ&hl=en","https://orcid.org/0000-0001-7091-1027","https://www.researchgate.net/profile/Mambu-Momoh-2","https://www.webofscience.com/wos/author/rid/KBR-3810-2024"]}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400..800;1,400..600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
-<style>
-/* Design tokens, December 2026.
-   Green, white and blue come from Sierra Leone's flag: forest green for the dark bands, harbor blue for links.
-   Yellow belongs to the plate alone: it is the color of a stopped TMB ELISA read at 450 nm. */
-:root{
-  --paper:#F5F7F6; --surface:#FFFFFF; --mist:#ECF1EE;
-  --ink:#14211C; --ink-2:#3A4843; --ink-3:#56635E; --line:#D3DCD7; --rule:#14211C;
-  --forest:#0F3B2F; --forest-2:#154737; --forest-line:#2B5A4C; --on-forest:#EEF5F1; --on-forest-2:#B8CEC5; --on-forest-3:#A0BBB0;
-  --blue:#0B5CAD; --blue-dark:#A8D0F5;
-  --plate:#0E2A22; --plate-edge:#2B5547; --plate-empty:#143A2F; --tmb:#F4CC5C;
-  --label:var(--ink-3); --gold:var(--blue); --gold-soft:var(--blue-dark);
-  --navy:var(--forest); --navy-2:var(--forest-2); --navy-line:var(--forest-line); --on-navy:var(--on-forest); --on-navy-2:var(--on-forest-2); --on-navy-3:var(--on-forest-3);
-  --shadow:0 1px 2px rgba(20,33,28,.06),0 8px 24px rgba(20,33,28,.06);
-  --sans:'Public Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --serif:'Newsreader', 'Iowan Old Style', Georgia, serif;
-  --ease-out:cubic-bezier(0.23,1,0.32,1); --ease-arrive:cubic-bezier(0.16,1,0.3,1);
-  color-scheme:light;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --paper:#0D1412; --surface:#131C19; --mist:#101815;
-    --ink:#E5ECE8; --ink-2:#B4C1BB; --ink-3:#8F9D97; --line:#26332E; --rule:#E5ECE8;
-    --forest:#0A261E; --forest-2:#0F3127; --forest-line:#22463A;
-    --blue:#8EC1F0; --plate:#081B15; --plate-empty:#0F2C23; --plate-edge:#22463A;
-    --shadow:0 1px 2px rgba(0,0,0,.35),0 8px 24px rgba(0,0,0,.35);
-    color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --paper:#0D1412; --surface:#131C19; --mist:#101815;
-  --ink:#E5ECE8; --ink-2:#B4C1BB; --ink-3:#8F9D97; --line:#26332E; --rule:#E5ECE8;
-  --forest:#0A261E; --forest-2:#0F3127; --forest-line:#22463A;
-  --blue:#8EC1F0; --plate:#081B15; --plate-empty:#0F2C23; --plate-edge:#22463A;
-  --shadow:0 1px 2px rgba(0,0,0,.35),0 8px 24px rgba(0,0,0,.35);
-  color-scheme:dark;
-}
-
-/* base */
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scrollbar-color:var(--ink-3) var(--paper)}
-body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;font-kerning:normal}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition-duration:.01ms!important;animation-duration:.01ms!important}}
-::selection{background:var(--tmb);color:#14211C}
-a{color:inherit;text-underline-offset:3px}
-p{margin:0}
-p,li{text-wrap:pretty}
-h1,h2,h3,h4{margin:0;font-family:var(--sans);font-weight:700;letter-spacing:-.012em;text-wrap:balance;line-height:1.15}
-button,input,textarea,select{font-family:inherit}
-.wrap{max-width:1200px;margin-inline:auto;padding-inline:20px}
-@media(min-width:720px){.wrap{padding-inline:40px}}
-.tnum{font-variant-numeric:lining-nums tabular-nums}
-:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
-[hidden]{display:none!important}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-section{scroll-margin-top:80px}
-.arrow{display:inline-block;width:10px;height:10px;flex:none;vertical-align:baseline}
-.prose-link,main p a,main li a{color:var(--blue)}
-.on-dark{color:var(--on-forest)}
-.on-dark p a,.on-dark li a{color:var(--blue-dark)}
-
-/* buttons */
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;font-size:15px;font-weight:600;text-decoration:none;border:1.5px solid transparent;border-radius:3px;cursor:pointer;transition:background-color 160ms var(--ease-out),color 160ms var(--ease-out),border-color 160ms var(--ease-out)}
-.btn-solid,.btn-navy,.btn-gold{background:var(--ink);color:var(--paper);border-color:var(--ink)}
-.btn-solid:hover,.btn-navy:hover,.btn-gold:hover{background:var(--forest);border-color:var(--forest);color:#fff}
-.btn-ink,.btn-line{background:transparent;color:var(--ink);border-color:var(--ink)}
-.btn-ink:hover,.btn-line:hover{background:var(--ink);color:var(--paper)}
-.btn:active{transform:translateY(1px)}
-
-/* header */
-.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--paper);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
-.brand{display:flex;align-items:baseline;gap:12px;text-decoration:none;min-width:0}
-.mono{display:none}
-.brand-name{font-size:19px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
-.brand-cred{display:none}
-.nav{display:none;align-items:center;gap:24px}
-.nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--ink-2);padding-block:8px;position:relative}
-.nav a:hover{color:var(--ink)}
-.nav a[aria-current="true"]{color:var(--ink)}
-.nav a:not(.cta)[aria-current="true"]::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:var(--ink)}
-.nav .cta{white-space:nowrap;display:inline-flex;align-items:center;min-height:40px;padding:8px 16px;border:1.5px solid var(--ink);border-radius:3px;color:var(--ink);font-weight:600}
-.nav .cta:hover{background:var(--ink);color:var(--paper)}
-.bar-tools{display:flex;align-items:center;gap:8px}
-.icon-btn,#menuBtn{width:42px;height:42px;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:3px;display:grid;place-items:center;cursor:pointer}
-.icon-btn:hover,#menuBtn:hover{border-color:var(--ink-3)}
-#themeBtn .moon{display:none}
-:root[data-theme="dark"] #themeBtn .sun{display:none}
-:root[data-theme="dark"] #themeBtn .moon{display:block}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) #themeBtn .sun{display:none}:root:not([data-theme="light"]) #themeBtn .moon{display:block}}
-.progress{display:none}
-@media(min-width:1080px){.nav{display:flex}#menuBtn{display:none}#mnav{display:none!important}}
-#menuBtn .x{display:none}
-#menuBtn[aria-expanded="true"] .x{display:block}
-#menuBtn[aria-expanded="true"] .bars{display:none}
-#mnav{position:absolute;left:0;right:0;top:100%;height:var(--sheet-h,80vh);overflow:auto;background:var(--paper);border-top:1px solid var(--line);padding:8px 20px 40px;display:flex;flex-direction:column}
-#mnav a{padding:14px 2px;border-bottom:1px solid var(--line);text-decoration:none;font-size:24px;font-weight:600;letter-spacing:-.01em}
-#mnav a.small{font-size:16px;color:var(--ink-2)}
-@media(min-width:720px){#mnav{padding-inline:40px}}
-#mnav.opening{animation:sheetIn 240ms var(--ease-out) both}
-@keyframes sheetIn{from{opacity:0}to{opacity:1}}
-
-/* meeting bar: shown only while a meeting notice is on */
-.notice{display:flex;align-items:center;justify-content:center;gap:12px;padding:10px 20px;background:var(--forest);color:var(--on-forest);font-size:14px;font-weight:500;line-height:1.35;text-decoration:none}
-.notice-go{font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
-.live-dot{display:none}
-.notice .live-dot.on,.event .live-dot.on{display:inline-block;width:9px;height:9px;border-radius:50%;background:#E5484D;flex:none}
-
-/* hero */
-.hero{background:var(--paper)}
-.hero-grid{display:grid;grid-template-columns:1fr;gap:36px;padding-block:48px 40px;position:relative}
-@media(min-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr) 340px;gap:64px;padding-block:72px 56px;align-items:start}}
-@media(min-width:1100px){.hero-grid{grid-template-columns:minmax(0,1fr) 380px}}
-.hero h1{font-size:clamp(44px,6.4vw,80px);line-height:1;letter-spacing:-.03em;font-weight:750}
-.hero .sub{font-size:clamp(20px,2.1vw,25px);line-height:1.35;font-weight:500;color:var(--ink);margin-top:20px;max-width:34ch}
-.hero .body{margin-top:16px;color:var(--ink-2);max-width:62ch;font-size:17px}
-.portrait{margin:0;background:var(--mist);border:1px solid var(--line);padding:8px}
-.portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
-.portrait figcaption{font-size:13px;color:var(--ink-3);padding:8px 2px 0}
-@media(max-width:899px){.portrait{position:absolute;top:48px;right:20px;width:104px;padding:4px}.portrait figcaption{display:none}.hero h1{max-width:calc(100% - 120px);min-height:142px}}
-@media(min-width:720px) and (max-width:899px){.portrait{right:40px;width:140px}.hero h1{max-width:calc(100% - 160px);min-height:186px}}
-.facts{margin:36px 0 0;border-top:2px solid var(--rule);max-width:760px}
-.facts div{display:grid;grid-template-columns:1fr;gap:2px;padding:12px 0;border-bottom:1px solid var(--line)}
-@media(min-width:640px){.facts div{grid-template-columns:150px 1fr;gap:20px}}
-.facts dt{font-size:14px;font-weight:600;color:var(--ink-3)}
-.facts dd{margin:0;font-size:16px;color:var(--ink)}
-.creds{display:none}
-
-/* the latest paper, one row under the hero */
-.event{background:var(--surface);border-block:1px solid var(--line)}
-.event-grid{display:grid;grid-template-columns:1fr;gap:20px;padding-block:28px}
-@media(min-width:960px){.event-grid{grid-template-columns:1.3fr .7fr;gap:56px;align-items:start}}
-.event-state{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:var(--ink-3)}
-.event h2{font-size:clamp(22px,2.2vw,28px);line-height:1.2;margin-top:6px;max-width:30em}
-.event-note{font-size:15px;color:var(--ink-2);margin-top:8px}
-.event-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-.event-facts{margin:0;border-top:2px solid var(--rule)}
-.event-facts div{display:grid;grid-template-columns:76px 1fr;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
-.event-facts dt{color:var(--ink-3)}
-.event-facts dd{margin:0;font-weight:500}
-
-/* section heads: a heading, and a lead only where it adds a fact */
-.sh{padding-top:76px;margin-bottom:28px;max-width:760px}
-.sh h2{font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-.022em}
-.sh .lead{font-size:18px;color:var(--ink-2);line-height:1.55;margin-top:14px;max-width:62ch}
-.on-dark .sh .lead{color:var(--on-forest-2)}
-.dark-band{background:var(--forest);color:var(--on-forest)}
-
-/* selected work: a dated list, newest last */
-.rows{border-top:2px solid var(--rule);margin-bottom:72px}
-.row{display:grid;grid-template-columns:1fr;gap:6px;padding:28px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
-@media(min-width:900px){.row{grid-template-columns:150px minmax(0,1fr) 220px;gap:32px;padding:32px 0}}
-.row .yr{font-size:15px;font-weight:600;color:var(--ink-3);font-variant-numeric:lining-nums tabular-nums;padding-top:4px}
-.row h3{font-size:clamp(22px,2.4vw,28px);line-height:1.18}
-.row .by-line{font-size:15px;color:var(--ink-3);margin-top:6px}
-.row p{color:var(--ink-2);margin-top:12px;max-width:64ch}
-.row .side{font-size:14px;font-weight:600;color:var(--ink-2);padding-top:6px}
-.row:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
-.row .side .arrow{display:none}
-
-/* methods index */
-.methods{border-top:2px solid var(--rule);margin-bottom:72px}
-.m-group{display:grid;grid-template-columns:1fr;gap:10px;padding:24px 0;border-bottom:1px solid var(--line)}
-@media(min-width:900px){.m-group{grid-template-columns:260px minmax(0,1fr);gap:32px}}
-.m-group h3{font-size:20px;line-height:1.25}
-.m-group .m-note{font-size:14px;color:var(--ink-3);margin-top:6px;max-width:30ch}
-.m-list{list-style:none;margin:0;padding:0}
-.m-list li{display:grid;grid-template-columns:1fr;gap:2px;padding:9px 0;border-bottom:1px dashed var(--line)}
-.m-list li:last-child{border-bottom:none}
-@media(min-width:720px){.m-list li{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}}
-.m-list .m{font-weight:600;font-size:16px}
-.m-list .w{font-size:15px;color:var(--ink-3)}
-.m-list .w a{color:var(--blue)}
-
-/* research areas, in outbreak order */
-.fw{padding-bottom:96px}
-.tabs{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--forest-line);border-left:1px solid var(--forest-line)}
-@media(min-width:560px){.tabs{grid-template-columns:repeat(3,1fr)}}
-@media(min-width:960px){.tabs{grid-template-columns:repeat(6,1fr)}}
-.tab{background:transparent;border:none;border-right:1px solid var(--forest-line);border-bottom:1px solid var(--forest-line);color:var(--on-forest-2);text-align:left;padding:14px 16px 16px;cursor:pointer;font-size:18px;font-weight:600;position:relative}
-.tab .n{display:block;font-size:14px;font-weight:500;color:var(--on-forest-3);margin-bottom:4px;font-variant-numeric:lining-nums tabular-nums}
-.tab[aria-selected="true"]{color:#fff;background:var(--forest-2)}
-.tab[aria-selected="true"]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:#fff}
-.tab:hover{color:#fff}
-.panel{display:grid;grid-template-columns:1fr;border:1px solid var(--forest-line);border-top:none}
-@media(min-width:900px){.panel{grid-template-columns:.8fr 1.2fr}}
-.fig{padding:36px 32px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:240px;border-bottom:1px solid var(--forest-line)}
-@media(min-width:900px){.fig{border-bottom:none;border-right:1px solid var(--forest-line)}}
-.fig .big{font-size:clamp(56px,7vw,96px);line-height:.95;font-weight:700;letter-spacing:-.03em;color:#fff;font-variant-numeric:lining-nums tabular-nums}
-.fig .cap{color:var(--on-forest-2);font-size:15px;max-width:34ch}
-.txt{padding:36px 32px}
-@media(min-width:900px){.txt{padding:40px 44px}}
-.txt .stage{display:none}
-.txt h3{font-size:clamp(26px,3vw,36px);line-height:1.1}
-.txt p{color:var(--on-forest-2);margin-top:16px;max-width:58ch}
-.txt .ev{margin-top:22px;padding-top:16px;border-top:1px solid var(--forest-line);font-size:15px;color:var(--on-forest-2)}
-.txt .ev a{color:var(--blue-dark)}
-.swap{animation:settle 200ms var(--ease-out)}
-@keyframes settle{from{opacity:.4}to{opacity:1}}
-
-/* research record: one small table, each source named */
-.rec-table{width:100%;border-collapse:collapse;border-top:2px solid var(--rule);font-size:16px}
-.rec-table th,.rec-table td{text-align:left;padding:12px 16px 12px 0;border-bottom:1px solid var(--line);vertical-align:baseline}
-.rec-table thead th{font-size:14px;font-weight:600;color:var(--ink-3)}
-.rec-table td.v{font-size:22px;font-weight:700;letter-spacing:-.01em;width:120px;font-variant-numeric:lining-nums tabular-nums}
-.rec-table td.s{color:var(--ink-3);font-size:15px;width:220px}
-@media(max-width:640px){.rec-table thead{display:none}.rec-table tr{display:grid;grid-template-columns:96px 1fr;border-bottom:1px solid var(--line);padding:10px 0}.rec-table td{border:none;padding:0 12px 0 0}.rec-table td.s{grid-column:2;width:auto}}
-.live-line{margin-top:16px;font-size:15px;color:var(--ink-2)}
-.live-line b{color:var(--ink);font-weight:700}
-.live-line a{color:var(--blue);margin-left:8px}
-.note{font-size:14px;color:var(--ink-3);margin-top:12px;max-width:90ch}
-.recs{display:grid;grid-template-columns:1fr;gap:28px;margin-top:48px;margin-bottom:96px}
-@media(min-width:900px){.recs{grid-template-columns:1fr 1fr;gap:48px}}
-.rec{border-top:2px solid var(--rule);padding-top:16px}
-.rec h3{font-size:20px}
-.rec .q{font-size:17px;line-height:1.55;margin-top:8px;color:var(--ink-2)}
-.rec .by{font-size:14px;color:var(--ink-3);margin-top:10px}
-.rec .by a{color:var(--blue)}
-
-/* publications and the plate */
-.platefig{scroll-margin-top:88px;margin:0 0 56px;display:grid;grid-template-columns:1fr;gap:28px;align-items:stretch}
-@media(min-width:1000px){.platefig{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:44px}}
-.plate-body{--gap:clamp(3px,.7vw,8px);background:var(--plate);color:#9DB8AD;border-radius:16px;clip-path:polygon(30px 0,100% 0,100% 100%,0 100%,0 30px);padding:clamp(14px,2.4vw,28px);padding-left:clamp(10px,1.6vw,18px);display:grid;grid-template-columns:clamp(16px,2vw,24px) 1fr;grid-template-rows:auto 1fr;gap:var(--gap);box-shadow:var(--shadow)}
-.plate-cols{grid-column:2;display:grid;grid-template-columns:repeat(12,1fr);gap:var(--gap);font-size:clamp(9px,1.1vw,12px);font-weight:600;text-align:center;font-variant-numeric:tabular-nums}
-.plate-rows{grid-column:1;grid-row:2;display:grid;grid-template-rows:repeat(8,1fr);gap:var(--gap);font-size:clamp(9px,1.1vw,12px);font-weight:600;align-items:center;text-align:center}
-.wells{grid-column:2;grid-row:2;display:grid;grid-template-rows:repeat(8,1fr);grid-auto-flow:column;grid-auto-columns:1fr;gap:var(--gap)}
-.well{--od:.45;aspect-ratio:1;border-radius:50%;border:1px solid var(--plate-edge);background:var(--plate-empty);padding:0;margin:0;min-width:0}
-button.well{cursor:pointer;border-color:color-mix(in srgb,#F1C95B 55%,var(--plate-edge));background:color-mix(in srgb,#F4CC5C calc(var(--od)*100%),#26291C);transition:background-color 700ms var(--ease-out),transform 160ms var(--ease-out),box-shadow 160ms var(--ease-out);transition-delay:calc(var(--c,0)*85ms + var(--r,0)*16ms),0s,0s}
-.wells.pre button.well{background:var(--plate-empty)}
-.wells.done button.well{transition-delay:0s}
-.wells.filtered button.well{transition:opacity 300ms var(--ease-out),transform 160ms var(--ease-out),box-shadow 160ms var(--ease-out)}
-.wells.filtered button.well:not(.hit){opacity:.14}
-.wells.filtered button.well.hit:not([aria-pressed="true"]){box-shadow:0 0 0 2px rgba(243,246,247,.55)}
-button.well:hover{transform:scale(1.12)}
-button.well[aria-pressed="true"]{box-shadow:0 0 0 2px var(--plate),0 0 0 4px #F3F6F7}
-button.well:focus-visible{outline:2px solid #F3F6F7;outline-offset:2px}
-@media (prefers-reduced-motion:reduce){button.well{transition-delay:0s!important;transition-duration:.01ms!important}}
-.plate-read{display:flex;flex-direction:column;border-top:2px solid var(--rule);padding-top:18px;min-width:0}
-.plate-read h3{font-size:clamp(22px,2.2vw,28px);line-height:1.15}
-.plate-read>p{font-size:16px;color:var(--ink-2);margin-top:12px;max-width:48ch}
-.pf{margin-top:14px;padding:14px 16px 16px;border:1px solid var(--ink);background:var(--surface)}
-.pf-h{font-size:20px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
-.pf-h:focus{outline:none}
-.pf-w{font-size:14px;color:var(--ink-2);margin-top:6px;line-height:1.5}
-.pf-a{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin-top:12px}
-.pf-b{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:none;border:1px solid var(--line);padding:8px 12px;cursor:pointer;min-height:40px}
-.pf-b:hover{border-color:var(--ink)}
-.pf-l{font-size:14px;font-weight:600;color:var(--blue)}
-#plateSel{margin-top:6px}
-.ps-id{font-size:14px;font-weight:700;color:var(--ink-3);margin-top:14px;font-variant-numeric:tabular-nums}
-.ps-c{font-size:16px;color:var(--ink);margin-top:8px;line-height:1.5}
-.ps-n{font-size:22px;font-weight:700;line-height:1.1;margin-top:12px;font-variant-numeric:tabular-nums}
-.ps-a{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:15px;font-weight:600;color:var(--blue)}
-.plate-scale{margin-top:auto;padding-top:22px;display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;font-size:13px;color:var(--ink-3);font-variant-numeric:tabular-nums}
-.plate-scale i{height:8px;border-radius:4px;background:linear-gradient(90deg,#26291C,#F4CC5C);border:1px solid var(--line)}
-.plate-src{grid-column:1/-1;display:flex;align-items:center;gap:8px}
-.newest{margin-bottom:48px}
-.sub-h{font-size:20px;font-weight:700;margin:0 0 12px}
-.sub-h small{font-size:14px;font-weight:500;color:var(--ink-3);margin-left:10px}
-.pubs{border-top:2px solid var(--rule)}
-.pub{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
-.pub .y{font-size:14px;font-weight:600;color:var(--ink-3);padding-top:2px;font-variant-numeric:lining-nums tabular-nums}
-.pub .c{color:var(--ink-2)}
-.pub .c b{color:var(--ink);font-weight:700}
-.pub .c a{color:var(--blue)}
-.newest .pubs a.pub{text-decoration:none;color:inherit;grid-template-columns:150px 1fr}
-.newest .pub .c b{font-weight:600}
-.newest a.pub:hover .c b{text-decoration:underline;text-underline-offset:3px}
-@media(max-width:640px){.newest .pubs a.pub{grid-template-columns:1fr;gap:4px}}
-.more-btn{margin:24px 0 96px;background:transparent;border:1.5px solid var(--ink);border-radius:3px;color:var(--ink);padding:12px 20px;font-size:15px;font-weight:600;cursor:pointer}
-.more-btn:hover{background:var(--ink);color:var(--paper)}
-
-/* collaborators */
-.cl{border-top:2px solid var(--rule)}
-.cl-row{display:grid;grid-template-columns:1fr;gap:8px;padding:22px 0;border-bottom:1px solid var(--line);scroll-margin-top:96px}
-@media(min-width:900px){.cl-row{grid-template-columns:240px 1fr 262px;gap:32px;align-items:baseline}}
-.cl-row h3{font-size:19px;line-height:1.25}
-.cl-w{min-width:0}
-.cl-n{font-size:15px;font-weight:600;color:var(--ink)}
-.cl-w p{font-size:16px;color:var(--ink-2);margin-top:4px;max-width:60ch}
-.cl-ph{margin:16px 0 0;max-width:340px}
-.cl-ph img{display:block;width:100%;height:auto;border:1px solid var(--line)}
-.cl-ph figcaption{font-size:14px;line-height:1.45;color:var(--ink-3);margin-top:7px}
-.cl-w .cl-m{font-size:14px;color:var(--ink-3);margin-top:10px}
-.cl-r{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-width:0}
-.cl-p{font-size:15px;font-weight:600;color:var(--blue);text-decoration:none;display:inline;text-wrap:pretty}
-.cl-p:hover{text-decoration:underline}
-.cl-p .arrow{margin-left:6px}
-.cl-also{display:flex;flex-direction:column;gap:5px;font-size:14px;line-height:1.4;width:100%}
-.cl-al{font-size:13px;font-weight:600;color:var(--ink-3)}
-.cl-also a{color:var(--ink-2);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
-.cl-also a:hover{color:var(--ink);text-decoration-color:currentColor}
-.cl-ct{display:grid;grid-template-columns:auto 1fr;column-gap:12px;row-gap:2px;align-items:center;text-align:left;font:inherit;color:var(--ink);background:none;border:1px solid var(--line);border-radius:3px;padding:7px 14px 7px 7px;cursor:pointer;min-height:44px}
-.cl-ct:hover{border-color:var(--ink)}
-.mp{grid-row:1/3;display:grid;grid-template-rows:repeat(8,4px);grid-auto-flow:column;grid-auto-columns:4px;gap:2px;padding:5px 6px;background:var(--plate);border-radius:4px;clip-path:polygon(7px 0,100% 0,100% 100%,0 100%,0 7px);min-width:48px;min-height:44px}
-.mp i{border-radius:50%;background:#1C4236}
-.mp i.f{background:#4B4631}
-.mp i.h{background:#F4CC5C}
-.cl-cn{font-size:14px;font-weight:700;font-variant-numeric:tabular-nums}
-.cl-cs{font-size:13px;color:var(--ink-3)}
-
-/* profiles and coverage */
-.media{padding-bottom:96px}
-.profiles{display:grid;grid-template-columns:1fr;gap:40px}
-@media(min-width:900px){.profiles{grid-template-columns:1fr 1fr;gap:56px}}
-.prof{border-top:1px solid var(--forest-line);padding-top:20px}
-.prof .mark{display:none}
-.prof .src{font-size:14px;font-weight:500;color:var(--on-forest-2)}
-.prof blockquote{margin:12px 0 0;font-family:var(--serif);font-size:clamp(22px,2.4vw,28px);line-height:1.35;color:var(--on-forest)}
-.prof .link{display:inline-block;margin-top:18px;font-size:15px;font-weight:600;color:var(--blue-dark)}
-.prof .link .arrow{display:none}
-.cov-h{margin-top:64px}
-.cov-h h3{font-size:22px}
-.cov-h p{color:var(--on-forest-2);font-size:16px;max-width:60ch;margin-top:6px}
-.cov{border-top:1px solid var(--forest-line);margin-top:18px}
-.cov a{display:grid;grid-template-columns:1fr;gap:4px;padding:16px 0;border-bottom:1px solid var(--forest-line);text-decoration:none;color:var(--on-forest)}
-@media(min-width:900px){.cov a{grid-template-columns:220px 1fr 260px 14px;gap:24px;align-items:baseline}}
-.cov .o{font-size:14px;font-weight:500;color:var(--on-forest-3)}
-.cov .h{font-size:18px;font-weight:600;line-height:1.3}
-.cov .p{font-size:14px;color:var(--on-forest-2)}
-.cov a:hover .h{text-decoration:underline;text-underline-offset:4px}
-
-/* about */
-.about{display:grid;grid-template-columns:1fr;gap:44px;padding-bottom:72px}
-@media(min-width:960px){.about{grid-template-columns:1.2fr .8fr;gap:72px}}
-.about .prose p{font-size:17px;color:var(--ink-2);max-width:62ch}
-.about .prose p+p{margin-top:16px}
-.about .prose p:first-child{font-family:var(--serif);font-size:clamp(21px,2.1vw,26px);line-height:1.45;color:var(--ink)}
-.glance{margin:0;border-top:2px solid var(--rule)}
-.glance div{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
-.glance dt{color:var(--ink-3)}
-.glance dd{margin:0;font-weight:500}
-.three{border-top:2px solid var(--rule);padding-top:24px;margin-bottom:96px}
-.three-h h3{font-size:clamp(24px,2.6vw,32px)}
-.three-h p{font-size:15px;color:var(--ink-3);margin-top:4px}
-.exp{display:grid;grid-template-columns:1fr;gap:32px;margin-top:28px}
-@media(min-width:900px){.exp{grid-template-columns:1fr 1fr 1fr;gap:28px}}
-.exp article{display:flex;flex-direction:column;gap:10px;min-width:0}
-.exp figure{margin:0;aspect-ratio:4/5;max-width:100%;overflow:hidden;background:var(--mist)}
-.exp figure img{display:block;width:100%;height:100%;object-fit:cover}
-.exp .ward{min-height:220px;background:var(--forest);color:var(--on-forest);display:flex;flex-direction:column;justify-content:flex-end;padding:28px}
-@media(min-width:900px){.exp .ward{aspect-ratio:4/5;min-height:0}}
-.exp .ward p{font-family:var(--serif);font-size:clamp(21px,2.1vw,26px);line-height:1.3}
-.exp .ward span{font-size:14px;color:var(--on-forest-2);margin-top:12px}
-.exp .when{font-size:14px;font-weight:600;color:var(--ink-3)}
-.exp h4{font-size:21px;line-height:1.2}
-.exp article>p{font-size:16px;color:var(--ink-2);max-width:46ch}
-.cap{font-size:14px;color:var(--ink-3)}
-
-/* experience */
-.xp{border-top:2px solid var(--rule);margin-bottom:96px}
-.xp-row{display:grid;grid-template-columns:1fr;gap:8px;padding:28px 0;border-bottom:1px solid var(--line)}
-@media(min-width:900px){.xp-row{grid-template-columns:150px 1fr;gap:32px}}
-.xp-row .when{font-size:15px;font-weight:600;color:var(--ink-3);font-variant-numeric:lining-nums tabular-nums}
-.xp-row h3{font-size:clamp(21px,2.2vw,26px)}
-.xp-row .org{font-size:15px;color:var(--ink-3);margin-top:4px}
-.xp-row ul{margin:14px 0 0;padding-left:18px;color:var(--ink-2);font-size:16px;max-width:70ch}
-.xp-row li+li{margin-top:7px}
-
-/* talks */
-.talks{display:grid;grid-template-columns:1fr;gap:56px;padding-bottom:96px}
-.talk{display:grid;grid-template-columns:1fr;gap:22px;align-items:start}
-@media(min-width:960px){.talk{grid-template-columns:1.1fr .9fr;gap:44px}.talk.flip{grid-template-columns:.7fr 1.3fr}}
-.talk .pics{display:grid;grid-template-columns:1fr;gap:10px;min-width:0}
-.talk .pics.two{grid-template-columns:1.6fr 1fr;align-items:start}
-.talk figure{margin:0;min-width:0}
-.talk figure img{display:block;width:100%;height:auto;object-fit:cover;background:var(--mist)}
-.talk .pics.two figure:first-child img{aspect-ratio:4/3}
-.talk .pics.two figure:last-child img{aspect-ratio:3/4}
-.talk .poster img{aspect-ratio:4/5;object-position:50% 30%}
-.talk figcaption{font-size:14px;color:var(--ink-3);margin-top:6px}
-.talk .body{min-width:0;border-top:2px solid var(--rule);padding-top:16px}
-.talk .d{font-size:14px;font-weight:600;color:var(--ink-3)}
-.talk .d span{display:block;font-weight:500}
-.talk h3{font-size:clamp(22px,2.4vw,28px);line-height:1.18;margin-top:8px}
-.talk .body p{color:var(--ink-2);margin-top:12px;max-width:58ch}
-.talk .body p.quiet{font-size:15px;color:var(--ink-3)}
-.zoom{display:block;overflow:hidden;background:var(--mist)}
-.prog{border:1px solid var(--line);background:var(--surface);padding:22px 22px 8px;min-width:0}
-.prog .t{font-size:19px;font-weight:700;line-height:1.25}
-.prog .s{font-size:14px;color:var(--ink-3);margin-top:6px}
-.prog ol{list-style:none;margin:16px 0 0;padding:0}
-.prog li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:15px;color:var(--ink-2)}
-.prog li .tm{font-variant-numeric:tabular-nums;color:var(--ink-3)}
-.prog li.me{color:var(--ink);font-weight:700}
-.more-talks{border-top:2px solid var(--rule)}
-.more-talks div{display:grid;grid-template-columns:1fr;gap:4px;padding:14px 0;border-bottom:1px solid var(--line)}
-@media(min-width:760px){.more-talks div{grid-template-columns:160px 1fr;gap:24px}}
-.more-talks .d{font-size:14px;font-weight:600;color:var(--ink-3)}
-.more-talks p{color:var(--ink-2);font-size:16px}
-
-/* questions (hidden until approved) */
-.qa{border-top:1px solid var(--forest-line)}
-.q-row{display:grid;grid-template-columns:1fr;gap:12px;padding:28px 0;border-bottom:1px solid var(--forest-line)}
-@media(min-width:960px){.q-row{grid-template-columns:.85fr 1.15fr;gap:56px}}
-.q-row h3{font-size:clamp(20px,2.2vw,26px);color:var(--on-forest)}
-.q-row .a p{color:var(--on-forest-2);max-width:62ch}
-.q-row .a p+p{margin-top:12px}
-.q-row .stamp{display:inline-block;margin-top:12px;font-size:14px;color:var(--on-forest-3)}
-.srcs{margin-top:28px;font-size:14px;color:var(--on-forest-2);max-width:90ch}
-.srcs a{color:var(--blue-dark)}
-
-/* field journal and outbreak notices */
-.jwrap{display:grid;grid-template-columns:1fr;gap:56px;padding-top:88px;padding-bottom:96px}
-@media(min-width:1000px){.jwrap{grid-template-columns:1.35fr .65fr;gap:72px;align-items:start}}
-h3.col{font-size:clamp(26px,3vw,34px)!important;margin:0 0 16px!important}
-.list{border-top:2px solid var(--rule)}
-.li{padding:18px 0;border-bottom:1px solid var(--line)}
-.li .d{font-size:14px;font-weight:600;color:var(--ink-3)}
-.li h4{font-size:19px;line-height:1.3;margin-top:4px}
-.li p{font-size:16px;color:var(--ink-2);margin-top:6px;max-width:68ch}
-.li .jl{margin-top:8px}
-.li .jl a{font-size:15px;font-weight:600;color:var(--blue)}
-.li .jf{margin:14px 0 0;max-width:480px;overflow:hidden}
-.li .jf img{display:block;width:100%;height:auto;border:1px solid var(--line)}
-.li .jf-two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px;max-width:620px}
-.li .jf-two .jfig{margin:0;min-width:0}
-.li .jf-two .jf{margin:0;max-width:none}
-.li .jf-two .jf img{aspect-ratio:4/3;object-fit:cover}
-.li .jfig figcaption{font-size:14px;line-height:1.45;color:var(--ink-3);margin-top:6px}
-.who-src{font-size:14px;color:var(--ink-3);margin-bottom:14px;line-height:1.45}
-@media(min-width:1000px){.who{position:sticky;top:96px}}
-a.who-li{display:block;text-decoration:none;color:inherit}
-a.who-li h4{font-size:17px}
-a.who-li:hover h4{text-decoration:underline;text-underline-offset:3px}
-
-/* CV versions */
-.cv-table{width:100%;border-collapse:collapse;border-top:2px solid var(--rule);margin-bottom:96px}
-.cv-table th,.cv-table td{text-align:left;padding:16px 16px 16px 0;border-bottom:1px solid var(--line);vertical-align:top}
-.cv-table thead th{font-size:14px;font-weight:600;color:var(--ink-3);padding-block:10px}
-.cv-table td.n{font-size:18px;font-weight:700;width:30%}
-.cv-table td.f{color:var(--ink-2);font-size:16px}
-.cv-table td.g{width:150px;text-align:right;padding-right:0}
-.cv-table a.dlbtn{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border:1.5px solid var(--ink);border-radius:3px;font-size:14px;font-weight:600;text-decoration:none;color:var(--ink);white-space:nowrap}
-.cv-table a.dlbtn:hover{background:var(--ink);color:var(--paper)}
-@media(max-width:700px){.cv-table thead{display:none}.cv-table tr{display:grid;grid-template-columns:1fr auto;gap:6px 12px;padding:14px 0;border-bottom:1px solid var(--line)}.cv-table td{border:none;padding:0;width:auto!important}.cv-table td.f{grid-column:1/-1;grid-row:2}.cv-table td.g{grid-row:1;grid-column:2}}
-
-/* contact */
-.cta-band{background:var(--mist);border-top:1px solid var(--line)}
-.cta-top{padding-top:88px}
-.cta-top h2{font-size:clamp(30px,3.6vw,44px);letter-spacing:-.022em}
-.cta-top .lead{font-size:18px;color:var(--ink-2);margin-top:12px;max-width:60ch}
-.cta-top .btn{display:none}
-.contact{display:grid;grid-template-columns:1fr;gap:40px;padding-block:36px 80px}
-@media(min-width:960px){.contact{grid-template-columns:.9fr 1.1fr;gap:72px}}
-.reach{border-top:2px solid var(--rule)}
-.reach>div{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
-.reach .k{font-size:14px;font-weight:600;color:var(--ink-3)}
-.reach .v{font-size:17px;margin-top:2px;word-break:break-word}
-.copy{flex:none;background:transparent;border:1px solid var(--line);border-radius:3px;color:var(--ink);padding:8px 12px;font-size:14px;font-weight:600;cursor:pointer}
-.copy:hover{border-color:var(--ink)}
-form{display:grid;gap:14px}
-label{display:block;font-size:14px;font-weight:600;color:var(--ink-2);margin-bottom:6px}
-input,textarea{width:100%;background:var(--surface);border:1px solid color-mix(in srgb,var(--ink) 25%,transparent);border-radius:3px;color:var(--ink);padding:12px 14px;font:inherit;font-size:16px}
-textarea{min-height:120px;resize:vertical}
-.fnote{font-size:14px;color:var(--ink-3)}
-#draftOut{display:none;margin-top:16px;border:1px solid var(--line);padding:16px;background:var(--surface)}
-#draftOut pre{white-space:pre-wrap;margin:0 0 12px;font-family:var(--sans);font-size:15px;color:var(--ink-2)}
-
-/* footer */
-footer{background:var(--forest);color:var(--on-forest)}
-.foot{display:grid;grid-template-columns:1fr;gap:32px;padding-block:48px}
-@media(min-width:900px){.foot{grid-template-columns:1.4fr .6fr .6fr}}
-.foot .n{font-size:24px;font-weight:700}
-.foot .r{font-size:15px;color:var(--on-forest-2);margin-top:6px}
-.foot .foot-h{font-size:14px;font-weight:600;color:var(--on-forest-3)}
-.foot ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
-.foot a{text-decoration:none;font-size:15px}
-.foot a:hover{text-decoration:underline;text-underline-offset:3px}
-.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:20px 32px;border-top:1px solid var(--forest-line);font-size:14px;color:var(--on-forest-2)}
-.legal a{text-decoration:none}
-
-@media print{.site,.notice,.btns,#msgForm,.bar-tools{display:none!important}.dark-band,footer{background:#fff;color:#000}}
-</style>
 </head>
 <body>
 
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="arr" viewBox="0 0 16 10"><path d="M0 5h14M10 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol><symbol id="ext" viewBox="0 0 10 10"><path d="M2 8L8 2M3 2h5v5" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol></svg>
 
 {% assign ev = site.data.event %}{% assign hl = site.data.highlight %}{% if ev.show %}<a class="notice" id="notice" href="{% if ev.show %}#astmh{% else %}#highlight{% endif %}"><span class="live-dot" aria-hidden="true"></span><span id="noticeText">{% if ev.show %}{{ ev.neutral_text | escape }}{% else %}{{ hl.notice_text | escape }}{% endif %}</span><span class="notice-go">Details</span></a>
-{% endif %}<header class="site">
-  <div class="wrap bar">
-    <a class="brand" href="#top"><span class="brand-name">Mambu Momoh</span><span class="brand-cred">PhD candidate, Tulane University</span></a>
-    <nav class="nav" id="nav" aria-label="Main">
-      <a href="#work">Work</a><a href="#methods">Methods</a><a href="#framework">Research</a><a href="#publications">Publications</a><a href="#talks">Talks</a><a href="#about">About</a><a href="#contact">Contact</a>
-      <a class="cta" href="#downloads">Download a CV</a>
-    </nav>
-    <div class="bar-tools">
-      <button id="themeBtn" class="icon-btn" type="button" aria-label="Switch between light and dark"><svg class="sun" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="3.4" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 1.2v2.2M9 14.6v2.2M1.2 9h2.2M14.6 9h2.2M3.5 3.5l1.5 1.5M13 13l1.5 1.5M3.5 14.5L5 13M13 5l1.5-1.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><svg class="moon" width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M14.8 11.2A6.4 6.4 0 0 1 6.8 3.2a6.4 6.4 0 1 0 8 8z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></button>
-      <button id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg class="bars" width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path d="M1 1h16M1 7h16M1 13h16" stroke="currentColor" stroke-width="1.6"/></svg><svg class="x" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14" stroke="currentColor" stroke-width="1.6"/></svg></button>
-    </div>
-  </div>
-  <div class="progress" aria-hidden="true"><span id="prog"></span></div>
-  <nav id="mnav" hidden aria-label="Menu">
-    <a href="#work">Work</a><a href="#methods">Methods</a><a href="#framework">Research</a><a href="#publications">Publications</a><a href="#talks">Talks</a><a href="#about">About</a><a href="#media">Coverage</a>{% if site.data.questions.show_on_site %}<a href="#questions">Questions</a>{% endif %}<a href="#contact">Contact</a><a class="small" href="#downloads">Download a CV</a>
-  </nav>
-</header>
+{% endif %}{% include header.html current="home" %}
 
 <main id="top">
 <section class="hero" aria-label="Introduction">
@@ -589,7 +68,7 @@ footer{background:var(--forest);color:var(--on-forest)}
     <div>
       <h2 id="hl-h">{{ hl.title | escape }}</h2>
       <p class="event-note">{{ hl.note | escape }}</p>
-      <div class="event-actions"><a class="btn btn-solid" href="{{ hl.link }}" target="_blank" rel="noopener">{{ hl.link_text | default: "Read the paper" | escape }}</a><a class="btn btn-ink" href="#journal">More news</a></div>
+      <div class="event-actions"><a class="btn btn-solid" href="{{ hl.link }}" target="_blank" rel="noopener">{{ hl.link_text | default: "Read the paper" | escape }}</a><a class="btn btn-ink" href="/journal/">More news</a></div>
     </div>
     <dl class="event-facts">
       {% for f in hl.facts %}<div><dt>{{ f.label | escape }}</dt><dd>{{ f.value | escape }}</dd></div>
@@ -692,12 +171,12 @@ footer{background:var(--forest);color:var(--on-forest)}
       <div class="plate-body">
         <div class="plate-cols" aria-hidden="true">{% for i in (1..12) %}<span>{{ i }}</span>{% endfor %}</div>
         <div class="plate-rows" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span></div>
-        <div class="wells" id="wells" role="group" aria-label="Papers shown as wells on a 96-well plate">{% for p in sel %}<button class="well" type="button" aria-pressed="false" data-link="{{ p.link }}" data-with="{{ p.with | join: ' ' }}" data-year="{{ p.year | escape }}" data-cite="{{ p.citation | escape }}" aria-label="{{ p.year | escape }}: {{ p.citation | escape }}"></button>{% endfor %}{% for p in mor %}<button class="well" type="button" aria-pressed="false" data-link="{{ p.link }}" data-with="{{ p.with | join: ' ' }}" data-year="{{ p.year | escape }}" data-cite="{{ p.citation | escape }}" aria-label="{{ p.year | escape }}: {{ p.citation | escape }}"></button>{% endfor %}{% if nempty > 0 %}{% for i in (1..nempty) %}<span class="well" aria-hidden="true"></span>{% endfor %}{% endif %}</div>
+        <div class="wells" id="wells" role="group" aria-label="Papers shown as wells on a 96-well plate">{% for p in sel %}<button class="well" type="button" aria-pressed="false" data-link="{{ p.link }}" data-with="{{ p.with | join: ' ' }} theme-{{ p.theme }}" data-year="{{ p.year | escape }}" data-cite="{{ p.citation | escape }}" aria-label="{{ p.year | escape }}: {{ p.citation | escape }}"></button>{% endfor %}{% for p in mor %}<button class="well" type="button" aria-pressed="false" data-link="{{ p.link }}" data-with="{{ p.with | join: ' ' }} theme-{{ p.theme }}" data-year="{{ p.year | escape }}" data-cite="{{ p.citation | escape }}" aria-label="{{ p.year | escape }}: {{ p.citation | escape }}"></button>{% endfor %}{% if nempty > 0 %}{% for i in (1..nempty) %}<span class="well" aria-hidden="true"></span>{% endfor %}{% endif %}</div>
       </div>
       <figcaption class="plate-read">
         <h3>{{ npaper }} papers{% if npre == 1 %} and a preprint{% elsif npre > 1 %} and {{ npre }} preprints{% endif %} on a 96-well plate</h3>
         <div class="pf" id="plateFilt" aria-live="polite" hidden><div class="pf-h" id="pfH" tabindex="-1"></div><p class="pf-w" id="pfW"></p><div class="pf-a"><button type="button" class="pf-b" id="pfAll">Show all papers</button><a class="pf-l" id="pfBack" href="#collaborators">Back to collaborators</a></div></div>
-        <p id="plateHelp">Each filled well is one paper from the list below, loaded down the columns from A1 in the same order. Conference abstracts, datasets and earlier preprint versions of published papers are not counted. The preprint is included because it has no published version yet. The yellow deepens with the number of citations, the way a stronger signal reads on an ELISA plate. Select a well to read it.</p>
+        <p id="plateHelp">Each filled well is one paper, loaded down the columns from A1. Conference abstracts, datasets and earlier preprint versions of published papers are not counted; the preprint is included because it has no published version yet. The yellow deepens with the number of citations, the way a stronger signal reads on an ELISA plate. Select a well to read it, or light up one theme from the list below.</p>
         <div id="plateSel" aria-live="polite" hidden><div class="ps-id" id="psId"></div><p class="ps-c" id="psC"></p><p class="ps-n" id="psN"></p><a class="ps-a" id="psA" href="#" target="_blank" rel="noopener">Open the paper <svg class="arrow" style="width:10px"><use href="#ext"/></svg></a></div>
         <div class="plate-scale"><span>0</span><i></i><span id="scaleMax"></span><span class="plate-src"><span class="live-dot" id="plateDot" aria-hidden="true"></span><span id="plateSrc">Citations per paper, OpenAlex, {{ site.data.live.snapshot_date | escape }}</span></span></div>
       </figcaption>
@@ -706,25 +185,15 @@ footer{background:var(--forest);color:var(--on-forest)}
       <h3 class="sub-h"><span class="live-dot" id="newDot" aria-hidden="true"></span>Most recent <small id="newSrc">OpenAlex, {{ site.data.live.snapshot_date | escape }}</small></h3>
       <div class="pubs" id="newList">{% for n in site.data.live.newest %}<a class="pub" href="{{ n.link }}" target="_blank" rel="noopener"><div class="y tnum">{{ n.date | escape }}</div><div class="c"><b>{{ n.title | escape }}</b>. {{ n.source | escape }}</div></a>{% endfor %}</div>
     </div>{% endif %}
-    <h3 class="sub-h">Selected papers</h3>
-    <div class="pubs">{% for p in site.data.publications.selected %}<div class="pub"><div class="y tnum">{{ p.year | escape }}</div><div class="c">{{ p.citation | escape | replace: "Momoh M.", "<b>Momoh M.</b>" }}{% if p.link != "" and p.link %} <a href="{{ p.link }}" target="_blank" rel="noopener">doi</a>{% endif %}</div></div>{% endfor %}</div>
-    <div class="pubs" id="morePubs" hidden>{% for p in site.data.publications.more %}<div class="pub"><div class="y tnum">{{ p.year | escape }}</div><div class="c">{{ p.citation | escape | replace: "Momoh M.", "<b>Momoh M.</b>" }}{% if p.link != "" and p.link %} <a href="{{ p.link }}" target="_blank" rel="noopener">doi</a>{% endif %}</div></div>{% endfor %}</div>
-    <button class="more-btn" id="moreBtn" aria-expanded="false" aria-controls="morePubs">Show {{ site.data.publications.more | size }} more</button>
+    <h3 class="sub-h" id="themes-h">Papers by theme</h3>
+    {% assign allp = site.data.publications.selected | concat: site.data.publications.more %}<div class="themes">
+      {% for t in site.data.publications.themes %}{% assign tn = 0 %}{% for p in allp %}{% if p.theme == t.key %}{% assign tn = tn | plus: 1 %}{% endif %}{% endfor %}{% if tn > 0 %}<details class="theme" id="th-{{ t.key }}"><summary><span class="t-n">{{ t.name | escape }}</span><span class="t-c">{{ tn }} {% if tn == 1 %}paper{% else %}papers{% endif %}</span></summary><div class="t-body"><button type="button" class="th-btn" aria-controls="wells" data-k="theme-{{ t.key }}" data-n="{{ tn }}" data-label="{{ t.name | escape }}: {{ tn }} {% if tn == 1 %}paper{% else %}papers{% endif %}" data-back="#th-{{ t.key }}" data-back-text="Back to the list">Show these on the plate</button><div class="pubs">{% for p in allp %}{% if p.theme == t.key %}<div class="pub"><div class="y tnum">{{ p.year | escape }}</div><div class="c">{{ p.citation | escape | replace: "Momoh M.", "<b>Momoh M.</b>" }}{% if p.link != "" and p.link %} <a href="{{ p.link }}" target="_blank" rel="noopener">doi</a>{% endif %}</div></div>{% endif %}{% endfor %}</div></div></details>
+      {% endif %}{% endfor %}</div>
+    <p class="pubs-note">The people behind these papers, by institution, are on the <a href="/collaborators/">Collaborators page</a>, where each row shows the papers we share on this plate.</p>
+    <div class="cl-data" hidden>{% for r in site.data.collaborators.rows %}{% if r.key %}{% assign n = 0 %}{% for p in allp %}{% if p.with contains r.key %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}<span data-k="{{ r.key }}" data-n="{{ n }}" data-name="{{ r.institution | escape }}" data-who="{% if r.filter_note != "" and r.filter_note %}{{ r.filter_note | escape }}{% endif %}" data-ppl="{{ r.people | escape }}" data-back="/collaborators/#cl-{{ r.key }}" data-back-text="Back to collaborators"></span>{% endif %}{% endfor %}</div>
   </div>
 </section>
 
-<section id="collaborators" aria-labelledby="cl-h">
-  <div class="wrap">
-    <div class="sh">
-      <div><h2 id="cl-h">Collaborators</h2></div>
-      <p class="lead">Most of my work came out of the Viral Hemorrhagic Fever Consortium, a group of university, government and industry labs working on Lassa fever and Ebola with Kenema Government Hospital. These are the people I worked with most. The count on each row is how many of my papers we share; select it to light those papers up on the plate above.</p>
-    </div>
-    <div class="cl">
-      {% assign allp = site.data.publications.selected | concat: site.data.publications.more %}{% for r in site.data.collaborators.rows %}{% assign n = 0 %}{% if r.key %}{% for p in allp %}{% if p.with contains r.key %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}{% endif %}<div class="cl-row"{% if r.key %} id="cl-{{ r.key }}"{% endif %}><h3>{{ r.institution | escape }}</h3><div class="cl-w">{% if r.people != "" and r.people %}<div class="cl-n">{{ r.people | escape }}</div>{% endif %}<p>{{ r.work | escape }}</p>{% if r.note != "" and r.note %}<p class="cl-m">{{ r.note | escape }}</p>{% endif %}{% if r.photo != "" and r.photo %}<figure class="cl-ph"><div class="jf"><img src="{{ r.photo | remove_first: '/' }}" alt="{{ r.photo_alt | escape }}" loading="lazy"></div>{% if r.photo_caption != "" and r.photo_caption %}<figcaption>{{ r.photo_caption | escape }}</figcaption>{% endif %}</figure>{% endif %}</div><div class="cl-r">{% if r.paper_link != "" and r.paper_link %}<a class="cl-p" href="{{ r.paper_link }}" target="_blank" rel="noopener">{{ r.paper | escape }} <svg class="arrow" style="width:10px"><use href="#ext"/></svg></a>{% endif %}{% if r.also and r.also.size > 0 %}<div class="cl-also"><span class="cl-al">Also</span>{% for a in r.also %}<a href="{{ a.link }}" target="_blank" rel="noopener">{{ a.label | escape }}</a>{% endfor %}</div>{% endif %}{% if n > 0 %}<button class="cl-ct" type="button" aria-controls="wells" data-k="{{ r.key }}" data-n="{{ n }}" data-name="{{ r.institution | escape }}" data-who="{% if r.filter_note != "" and r.filter_note %}{{ r.filter_note | escape }}{% endif %}" data-ppl="{{ r.people | escape }}"><span class="mp" aria-hidden="true"></span><span class="cl-cn">{{ n }} {% if n == 1 %}paper{% else %}papers{% endif %} together</span><span class="cl-cs">Show them on the plate</span></button>{% endif %}</div></div>
-      {% endfor %}</div>
-    <p class="note" style="margin-bottom:88px">Affiliations are given as they were when we worked together, except where the work continues.</p>
-  </div>
-</section>
 <section class="dark-band on-dark" id="media" aria-labelledby="media-h">
   <div class="wrap media">
     <div class="sh">
@@ -808,102 +277,27 @@ footer{background:var(--forest);color:var(--on-forest)}
   </div>
 </section>
 
-<section id="talks" aria-labelledby="talks-h">
+<section id="updates" aria-labelledby="up-h">
   <div class="wrap">
-    <div class="sh">
-      <div><h2 id="talks-h">Talks</h2></div>
-      <p class="lead">Most of my talks are about the 2014 Ebola outbreak in Kenema, which I went through as a laboratory scientist and as a patient, and now study as a researcher.</p>
-    </div>
-    <div class="talks">
-      <div class="talk">
-        <div class="pics two">
-          <figure><span class="zoom"><img src="assets/img/astmh26_conversation.webp" alt="Mambu Momoh at his board in the ASTMH exhibition hall, explaining the work to a visitor" width="1200" height="900" loading="lazy"></span><figcaption>Talking a visitor through the data</figcaption></figure>
-          <figure><span class="zoom"><img src="assets/img/astmh26_board.webp" alt="Mambu Momoh smiling beside abstract 6200 at ASTMH 2026" width="900" height="1200" loading="lazy"></span><figcaption>Abstract 6200, Gaylord National Harbor</figcaption></figure>
-        </div>
-        <div class="body">
-          <div class="d">19 November 2026<span>ASTMH Annual Meeting, National Harbor, Maryland</span></div>
-          <h3>Decade-long antibody trajectories in Ebola survivors</h3>
-          <p>Abstract 6200 at the American Society of Tropical Medicine and Hygiene annual meeting. It tracks which Ebola proteins survivors' antibodies recognize over a decade, and whether those antibodies still work, alongside their household contacts and people from the same communities with no history of Ebola.</p>
-          <p class="quiet">Preliminary and not yet peer reviewed, so the results on the board are blurred in these photos.</p>
-        </div>
+    <div class="sh"><h2 id="up-h">Talks and news</h2></div>
+    <div class="updates">
+      <div>
+        <h3>Recent talks</h3>
+        <ul class="u-list">
+          <li><span class="d">19 November 2026</span><a href="/talks/#astmh-2026">Decade-long antibody trajectories in Ebola survivors</a><span class="w">ASTMH Annual Meeting, National Harbor, Maryland</span></li>
+          <li><span class="d">October 2026</span><a href="/talks/#tulane-retreat-2026">Antibody kinetics after Ebola virus disease</a><span class="w">Tulane Biomedical Sciences Graduate Program Retreat</span></li>
+          <li><span class="d">March 2025</span><a href="/talks/#tulane-lecture">Guest lecture on the West African Ebola outbreak</a><span class="w">Pandemics and Public Health, Tulane University</span></li>
+        </ul>
+        <a class="more-link" href="/talks/">All talks</a>
       </div>
-      <div class="talk">
-        <div class="pics two">
-          <figure><span class="zoom"><img src="assets/img/retreat26_room.webp" alt="Mambu Momoh at the lectern in a banquet room, with his title slide for the Biomedical Sciences Graduate Program Fall 2026 Retreat on the screen" width="1024" height="768" loading="lazy"></span><figcaption>Biomedical Sciences Graduate Program Fall 2026 Retreat</figcaption></figure>
-          <figure><span class="zoom"><img src="assets/img/retreat26_podium.webp" alt="Mambu Momoh speaking at a wooden lectern, with faculty and students seated at tables in front" width="900" height="1200" loading="lazy"></span><figcaption>New Orleans, October 2026</figcaption></figure>
-        </div>
-        <div class="body">
-          <div class="d">October 2026<span>Tulane Biomedical Sciences Graduate Program Retreat, New Orleans</span></div>
-          <h3>Antibody Kinetics After Ebola Virus Disease: A Decade-Scaled Longitudinal Comparison of Antibody Response in Survivors and Household Contacts</h3>
-          <p>The first part of my dissertation, presented to Tulane's Biomedical Sciences faculty and students: antibody follow-up in 155 Ebola survivors and 383 of their household contacts in Kenema and Kailahun, over a decade.</p>
-          <p class="quiet">Preliminary and not yet peer reviewed. Dr. John Schieffelin's lab.</p>
-        </div>
+      <div>
+        <h3>Field journal</h3>
+        <ul class="u-list">{% for e in site.data.journal.entries limit:3 %}<li><span class="d">{{ e.date | escape }}</span><a href="/journal/#j-{{ forloop.index }}">{{ e.title | escape }}</a></li>{% endfor %}</ul>
+        <a class="more-link" href="/journal/">The full field journal</a>
       </div>
-      <div class="talk">
-        <div class="pics two">
-          <figure><span class="zoom"><img src="assets/img/lecture25_room.webp" alt="Mambu Momoh lecturing at the front of a Tulane classroom" width="1200" height="900" loading="lazy"></span><figcaption>Pandemics and Public Health, Tulane Uptown campus</figcaption></figure>
-          <figure><span class="zoom"><img src="assets/img/lecture25_lectern.webp" alt="Mambu Momoh at the lectern with his title slide on the screen behind him" width="900" height="1200" loading="lazy"></span><figcaption>New Orleans, March 2025</figcaption></figure>
-        </div>
-        <div class="body">
-          <div class="d">March 2025 and March 2024<span>Pandemics and Public Health, Tulane University, New Orleans</span></div>
-          <h3>Guest lecture on the West African Ebola outbreak</h3>
-          <p>An undergraduate public health course at Tulane, taught by Dr. Nell Bond, who asked me to tell the class what the 2014 outbreak looked like from inside the laboratory that confirmed Sierra Leone's first case, and to set it beside other pandemics and emerging infectious diseases. I gave the lecture for the first time in March 2024 and was invited back the following March.</p>
-        </div>
+      <div>
+        {% include media-next.html %}
       </div>
-      <div class="talk">
-        <div class="prog" aria-label="Symposium programme, 9 March 2022">
-          <div class="t">Transforming the response against Ebola</div>
-          <div class="s">The story of MSD's Ebola vaccine: from bench to arms, Virtual, 9 March 2022</div>
-          <ol>
-            <li><span class="tm">14:00–14:10</span><span>Welcome and introduction, Jean-Marie Okwo Bele</span></li>
-            <li class="me"><span class="tm">14:10–14:20</span><span>Patient perspective: surviving Ebola disease, Mambu Momoh</span></li>
-            <li><span class="tm">14:20–14:35</span><span>Development of MSD's Ebola vaccine, Beth-Ann Coller</span></li>
-            <li><span class="tm">14:35–14:55</span><span>Inter-agency coordination and collaboration for registration, Mimi Delese Darko</span></li>
-          </ol>
-        </div>
-        <div class="body">
-          <div class="d">9 March 2022<span>Virtual symposium</span></div>
-          <h3>Patient perspective: surviving Ebola disease</h3>
-          <p>The opening talk at MSD's stand-alone scientific symposium on its Ebola vaccine. The session was chaired by Jean-Marie Okwo Bele, former director of WHO's Department of Vaccines and Immunization, with speakers from Merck and the Ghana Food and Drugs Authority.</p>
-          <p class="quiet">Times shown in CET, from the published programme.</p>
-        </div>
-      </div>
-      <div class="talk">
-        <div class="pics two">
-          <figure><span class="zoom"><img src="assets/img/uncity_audience.webp" alt="Mambu Momoh at the lectern in a full auditorium at UN City, below a slide titled Early response efforts" width="960" height="720" loading="lazy"></span><figcaption>Speaking at UN City. Photo: Viral Hemorrhagic Fever Consortium</figcaption></figure>
-          <figure><span class="zoom"><img src="assets/img/uncity_lectern.webp" alt="Mambu Momoh speaking at a lectern with his name card, below the United Nations emblem" width="720" height="960" loading="lazy"></span><figcaption>UN City, Copenhagen</figcaption></figure>
-        </div>
-        <div class="body">
-          <div class="d">December 2019<span>UN City, Copenhagen</span></div>
-          <h3>Joint UNICEF, UNFPA and WHO meeting with manufacturers and suppliers</h3>
-          <p>WHO invited me to the 2019 joint meeting, held under the theme "Improving the Response of Global Public Health in a Fast-Changing World." I spoke about the Ebola response in Kenema: what the district did for itself, the partners who left, and the laboratory that detected the first case and kept diagnosing patients with the few partners who stayed.</p>
-          <p class="quiet">Invitation from WHO's Director of Regulation of Medicines and other Health Technologies, 15 November 2019.</p>
-        </div>
-      </div>
-      <div class="talk flip">
-        <div class="pics"><figure class="poster"><span class="zoom"><img src="assets/img/wistar.webp" alt="Easel in the Wistar Institute lobby with a poster for the special seminar Surviving Ebola: One Man, Three Experiences, Friday September 20, 2019" width="700" height="875" loading="lazy"></span><figcaption>Grossman Auditorium, the Wistar Institute</figcaption></figure></div>
-        <div class="body">
-          <div class="d">20 September 2019<span>The Wistar Institute, Philadelphia</span></div>
-          <h3>Surviving Ebola: One Man, Three Experiences</h3>
-          <p>A special seminar, free and open to the public. The title became the way I tell this story: as a laboratory responder, as a patient, and as a scientist studying survivors.</p>
-          <p class="quiet">The same month I also spoke at Merck &amp; Co.'s Ebola Chief's Round seminar in Philadelphia.</p>
-        </div>
-      </div>
-      <div class="talk">
-        <div class="pics two">
-          <figure><span class="zoom"><img src="assets/img/vhfc2019_talk.webp" alt="Mambu Momoh speaking beside a wooden lectern at the Viral Hemorrhagic Fever Consortium meeting" width="720" height="540" loading="lazy"></span><figcaption>At the consortium meeting, Boulder</figcaption></figure>
-          <figure><span class="zoom"><img src="assets/img/vhfc2019_setup.webp" alt="Mambu Momoh standing beside Matt Boisen, who is setting up a laptop at the lectern" width="450" height="600" loading="lazy"></span><figcaption>Matt Boisen, the meeting host, setting up before my talk</figcaption></figure>
-        </div>
-        <div class="body">
-          <div class="d">July 2019<span>Viral Hemorrhagic Fever Consortium meeting, Boulder, Colorado</span></div>
-          <h3>Updates on the Ebola outbreak response in Sierra Leone</h3>
-          <p>An update from Kenema for the Viral Hemorrhagic Fever Consortium, the group of university, government and industry labs that works with Kenema Government Hospital on Lassa fever and Ebola.</p>
-          <p class="quiet">Matt Boisen of Zalgen Labs hosted the meeting. His company's rapid tests are the ones we validated at Kenema.</p>
-        </div>
-      </div>
-      <div class="more-talks">
-        {% for t in site.data.talks.other_talks %}<div><span class="d">{{ t.date | escape }}</span><p>{{ t.text | escape }}</p></div>
-        {% endfor %}</div>
     </div>
   </div>
 </section>
@@ -921,21 +315,6 @@ footer{background:var(--forest);color:var(--on-forest)}
   </div>
 </section>{% endif %}
 
-<section id="journal" aria-label="Recent news" style="background:var(--mist);border-top:1px solid var(--line)">
-  <div class="wrap jwrap">
-    <div>
-      <h3 class="col" style="font-size:40px;margin:0 0 22px">Field journal</h3>
-      <div class="list">
-        {% for e in site.data.journal.entries %}<div class="li"><div class="d">{{ e.date | escape }}</div><h4>{{ e.title | escape }}</h4><p>{{ e.text | escape }}</p>{% if e.link != "" and e.link %}<p class="jl"><a href="{{ e.link }}" target="_blank" rel="noopener">{{ e.link_text | default: "Read it" | escape }} <svg class="arrow" style="width:10px"><use href="#ext"/></svg></a></p>{% endif %}{% if e.image != "" and e.image %}<figure class="jf"><img src="{{ e.image | remove_first: '/' }}" alt="{{ e.image_alt | escape }}" loading="lazy"></figure>{% endif %}{% if e.images %}<div class="jf-two">{% for im in e.images %}<figure class="jfig"><div class="jf"><img src="{{ im.src | remove_first: '/' }}" alt="{{ im.alt | escape }}" loading="lazy"></div>{% if im.caption != "" and im.caption %}<figcaption>{{ im.caption | escape }}</figcaption>{% endif %}</figure>{% endfor %}</div>{% endif %}</div>
-        {% endfor %}</div>
-    </div>
-    {% if site.data.live.show_who %}<aside class="who" aria-labelledby="who-h">
-      <h3 class="col" id="who-h">Outbreak notices</h3>
-      <p class="who-src"><span class="live-dot" id="whoDot" aria-hidden="true"></span><span id="whoSrc">WHO Disease Outbreak News on Ebola, Marburg and Lassa fever, as of {{ site.data.live.snapshot_date | escape }}.</span></p>
-      <div class="list" id="whoList">{% for w in site.data.live.who %}<a class="li who-li" href="{{ w.link }}" target="_blank" rel="noopener"><div class="d">{{ w.date | escape }}</div><h4>{{ w.title | escape }}</h4></a>{% endfor %}</div>
-    </aside>{% endif %}
-  </div>
-</section>
 
 <section id="downloads" aria-labelledby="dl-h">
   <div class="wrap">
@@ -980,16 +359,7 @@ footer{background:var(--forest);color:var(--on-forest)}
 </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot">
-      <div><div class="n">Mambu Momoh</div><div class="r">Biomedical scientist working on outbreak diagnostics and vaccine immunology</div></div>
-      <div><h2 class="foot-h">Pages</h2><ul><li><a href="#work">Work</a></li><li><a href="#methods">Methods</a></li><li><a href="#framework">Research</a></li><li><a href="#publications">Publications</a></li><li><a href="#media">Coverage</a></li><li><a href="#about">About</a></li><li><a href="#talks">Talks</a></li><li><a href="#contact">Contact</a></li></ul></div>
-      <div><h2 class="foot-h">Connect</h2><ul><li><a href="https://www.linkedin.com/in/mambumomoh/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://scholar.google.com/citations?user=mCrGTx0AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li><li><a href="https://orcid.org/0000-0001-7091-1027" target="_blank" rel="noopener">ORCID</a></li><li><a href="https://www.researchgate.net/profile/Mambu-Momoh-2" target="_blank" rel="noopener">ResearchGate</a></li><li><a href="https://www.webofscience.com/wos/author/rid/KBR-3810-2024" target="_blank" rel="noopener">Web of Science</a></li></ul></div>
-    </div>
-    <div class="legal"><span>© 2026 Mambu Momoh</span><a href="#downloads">Download CV</a></div>
-  </div>
-</footer>
+{% include footer.html %}
 
 <script>
 (function(){
@@ -999,24 +369,6 @@ footer{background:var(--forest);color:var(--on-forest)}
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   function $(id){return document.getElementById(id);}
   function fmt(n){return Number(n).toLocaleString('en-US');}
-
-  /* menu: a full sheet on small screens */
-  var mb=$('menuBtn'), mn=$('mnav');
-  function menu(open){
-    mn.hidden=!open; mb.setAttribute('aria-expanded',String(open)); mb.setAttribute('aria-label',open?'Close menu':'Open menu');
-    if(open){hdr.style.setProperty('--sheet-h',Math.max(240,window.innerHeight-hdr.getBoundingClientRect().bottom)+'px');mn.classList.remove('opening');void mn.offsetWidth;mn.classList.add('opening');}
-    root.style.overflow=open?'hidden':'';
-  }
-  mn.querySelectorAll('a').forEach(function(a,i){a.style.setProperty('--i',i);});
-  mb.addEventListener('click',function(){menu(mn.hidden);});
-  mn.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu(false);});});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!mn.hidden){menu(false);mb.focus();}});
-  window.addEventListener('resize',function(){if(!mn.hidden&&window.innerWidth>=1120)menu(false);});
-
-  /* light and dark */
-  var tb=$('themeBtn');
-  function isDark(){var t=root.getAttribute('data-theme');if(t)return t==='dark';return !!(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches);}
-  tb.addEventListener('click',function(){var next=isDark()?'light':'dark';root.setAttribute('data-theme',next);try{localStorage.setItem('mm-theme',next);}catch(e){}});
 
   /* research areas: six panels, one visible */
   var tabs=[].slice.call(document.querySelectorAll('.tab'));
@@ -1064,7 +416,7 @@ footer{background:var(--forest);color:var(--on-forest)}
     });
   }
   window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
-  var SPY={work:'#work',methods:'#methods',framework:'#framework',research:'#framework',publications:'#publications',collaborators:'#publications',media:'#about',about:'#about',experience:'#about',talks:'#talks',questions:'',journal:'',downloads:'#downloads',contact:'#contact'};
+  var SPY={work:'/#work',methods:'/#methods',framework:'/#framework',research:'/#framework',publications:'/#publications',media:'/#about',about:'/#about',experience:'/#about',updates:'',questions:'',downloads:'/#downloads',contact:'/#contact'};
   var links=[].slice.call(document.querySelectorAll('#nav a'));
   function mark(href){links.forEach(function(a){if(a.getAttribute('href')===href)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});}
   if('IntersectionObserver' in window){
@@ -1155,11 +507,11 @@ footer{background:var(--forest);color:var(--on-forest)}
     var k=b.getAttribute('data-k'), n=b.getAttribute('data-n');
     wellsBox.classList.remove('pre'); wellsBox.classList.add('done','filtered');
     wells.forEach(function(w){w.classList.toggle('hit',(' '+(w.getAttribute('data-with')||'')+' ').indexOf(' '+k+' ')>-1);});
-    $('pfH').textContent=n+(n==='1'?' paper':' papers')+' with '+b.getAttribute('data-name');
+    $('pfH').textContent=b.getAttribute('data-label')||(n+(n==='1'?' paper':' papers')+' with '+b.getAttribute('data-name'));
     var who=b.getAttribute('data-who'), ppl=(b.getAttribute('data-ppl')||'').split(', ').filter(Boolean);
     if(!who&&ppl.length)who='Papers with '+(ppl.length>1?ppl.slice(0,-1).join(', ')+' or '+ppl[ppl.length-1]:ppl[0])+' among the authors.';
     $('pfW').textContent=who||'';
-    $('pfBack').href='#cl-'+k; pf.hidden=false;
+    var back=$('pfBack'); back.href=b.getAttribute('data-back')||('/collaborators/#cl-'+k); back.textContent=b.getAttribute('data-back-text')||'Back to collaborators'; pf.hidden=false;
     $('plateFig').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
     setTimeout(function(){try{$('pfH').focus({preventScroll:true});}catch(e){$('pfH').focus();}},reduce?0:500);
   }
@@ -1174,6 +526,10 @@ footer{background:var(--forest);color:var(--on-forest)}
     b.addEventListener('click',function(){filt(b);});
   });
   if($('pfAll'))$('pfAll').addEventListener('click',unfilt);
+  [].forEach.call(document.querySelectorAll('.th-btn'),function(b){b.addEventListener('click',function(){filt(b);});});
+  /* arriving from the Collaborators page: /?with=key lights that collaborator's papers */
+  var wq=/[?&]with=([a-z0-9-]+)/.exec(location.search), wb=wq&&document.querySelector('.cl-data [data-k="'+wq[1]+'"]');
+  if(wb)setTimeout(function(){filt(wb);},250);
 
   /* live figures: OpenAlex for citations and newest papers, WHO for outbreak notices.
      Everything on the page already shows a saved figure; these calls only replace it when they succeed. */
@@ -1267,8 +623,6 @@ footer{background:var(--forest);color:var(--on-forest)}
     io.observe(exp);
   }
 
-  var mbtn=document.getElementById('moreBtn'), more=document.getElementById('morePubs'), label=mbtn.textContent;
-  mbtn.addEventListener('click',function(){var o=!more.hidden;more.hidden=o;mbtn.textContent=o?label:'Show fewer';mbtn.setAttribute('aria-expanded',String(!o));});
 
   function fallbackCopy(t){var ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);}
   function wire(btn,get,idle){btn.addEventListener('click',function(){var t=get();var done=function(){btn.textContent='Copied';setTimeout(function(){btn.textContent=idle;},1600);};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fallbackCopy(t);done();});}else{fallbackCopy(t);done();}});}
@@ -1287,39 +641,7 @@ footer{background:var(--forest);color:var(--on-forest)}
 })();
 </script>
 
-<script>
-(function(){
-  var sel='.talk figure img,.li .jf img,.exp figure img,.cl-ph img';
-  var imgs=[].slice.call(document.querySelectorAll(sel));
-  if(!imgs.length||typeof HTMLDialogElement!=='function')return;
-  var ico=function(d){return '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="'+d+'" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';};
-  var d=document.createElement('dialog'); d.className='lb'; d.setAttribute('aria-label','Photo viewer');
-  d.innerHTML='<figure class="lb-fig"><img alt=""><figcaption><span class="lb-cap"></span><span class="lb-n"></span></figcaption></figure>'+
-    '<button class="lb-x" type="button" aria-label="Close photo">'+ico('M6 6l12 12M18 6L6 18')+'</button>'+
-    '<button class="lb-p" type="button" aria-label="Previous photo">'+ico('M15 5l-7 7 7 7')+'</button>'+
-    '<button class="lb-nx" type="button" aria-label="Next photo">'+ico('M9 5l7 7-7 7')+'</button>';
-  document.body.appendChild(d);
-  var im=d.querySelector('img'),cap=d.querySelector('.lb-cap'),num=d.querySelector('.lb-n'),prev=d.querySelector('.lb-p'),next=d.querySelector('.lb-nx'),group=[],at=0,opener=null,x0=null;
-  function groupOf(el){var g=el.closest('.talk,.li,.exp,.cl-row');return g?[].slice.call(g.querySelectorAll(sel)):[el];}
-  function capOf(el){var f=el.closest('figure'),c=f&&f.querySelector('figcaption');
-    if(!c){var a=el.closest('article');c=a&&a.querySelector('.cap');}
-    if(!c){var li=el.closest('.li');c=li&&li.querySelector('h4');}
-    return c?c.textContent:el.alt;}
-  function show(i){at=(i+group.length)%group.length;var el=group[at];im.src=el.currentSrc||el.src;im.alt=el.alt;cap.textContent=capOf(el);
-    num.textContent=group.length>1?(at+1)+' of '+group.length:'';prev.hidden=next.hidden=group.length<2;}
-  function open(el){opener=el;group=groupOf(el);show(group.indexOf(el));d.showModal();d.classList.remove('in');void d.offsetWidth;d.classList.add('in');}
-  imgs.forEach(function(el){el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-label','View larger: '+el.alt);el.classList.add('lb-t');
-    el.addEventListener('click',function(){open(el);});
-    el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(el);}});});
-  d.querySelector('.lb-x').addEventListener('click',function(){d.close();});
-  prev.addEventListener('click',function(){show(at-1);});
-  next.addEventListener('click',function(){show(at+1);});
-  d.addEventListener('keydown',function(e){if(group.length<2)return;if(e.key==='ArrowLeft')show(at-1);if(e.key==='ArrowRight')show(at+1);});
-  d.addEventListener('click',function(e){if(e.target===d||e.target.classList.contains('lb-fig'))d.close();});
-  d.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
-  d.addEventListener('touchend',function(e){if(x0===null||group.length<2)return;var dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>50)show(dx<0?at+1:at-1);});
-  d.addEventListener('close',function(){d.classList.remove('in');if(opener)opener.focus({preventScroll:true});});
-})();
-</script>
+<script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/viewer.js" defer></script>
 </body>
 </html>

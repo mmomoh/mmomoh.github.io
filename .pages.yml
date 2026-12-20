@@ -95,7 +95,23 @@ content:
     path: _data/live.yml
     fields:
       - { name: show_openalex, label: Show live citation figures and newest papers (OpenAlex), type: boolean }
-      - { name: show_who, label: Show WHO outbreak notices, type: boolean }
+  - name: media
+    label: Work in progress (stories and videos on the way)
+    type: file
+    path: _data/media.yml
+    fields:
+      - { name: title, label: Heading, type: string }
+      - name: items
+        label: Items
+        type: object
+        list: true
+        fields:
+          - { name: show, label: Show on the site, type: boolean }
+          - { name: title, label: Title, type: string }
+          - { name: format, label: "Format (for example: video)", type: string }
+          - { name: status, label: "Status (for example: In production, Planned, Published)", type: string }
+          - { name: text, label: One line about it, type: text }
+          - { name: link, label: Link once it is published, type: string }
   - name: highlight
     label: Highlight after a meeting
     type: file
@@ -159,6 +175,13 @@ content:
     type: file
     path: _data/publications.yml
     fields:
+      - name: themes
+        label: Themes (the groups in the papers list, in order)
+        type: object
+        list: true
+        fields:
+          - { name: key, label: Short key used on each paper, type: string }
+          - { name: name, label: Theme name shown on the site, type: string }
       - name: selected
         label: Selected papers (shown first)
         type: object
@@ -168,8 +191,9 @@ content:
           - { name: citation, label: Citation (keep "Momoh M." so it is bolded), type: text }
           - { name: link, label: DOI link, type: string }
           - { name: with, label: Collaborator keys that share this paper (from Collaborators), type: string, list: true }
+          - { name: theme, label: "Theme key (dx, imm, surv, gen, gh or clin; see Themes above)", type: string }
       - name: more
-        label: More papers (behind the Show more button)
+        label: More papers (after the selected ones on the plate)
         type: object
         list: true
         fields:
@@ -177,6 +201,7 @@ content:
           - { name: citation, label: Citation, type: text }
           - { name: link, label: DOI link, type: string }
           - { name: with, label: Collaborator keys that share this paper (from Collaborators), type: string, list: true }
+          - { name: theme, label: "Theme key (dx, imm, surv, gen, gh or clin; see Themes above)", type: string }
   - name: research_record
     label: Research record numbers
     type: file

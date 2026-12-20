@@ -16,7 +16,7 @@ groups:
   - method: CRISPR/Cas12a detection
     where: Cytomegalovirus in infant saliva (Scientific Reports, 2026)
 - name: Immunology
-  note: A six-assay panel for survivor and vaccine studies at Tulane
+  note: Survivor and vaccine studies in Kenema and at Tulane
   methods:
   - method: ELISA, MSD and Luminex serology
     where: Ebola survivors and household contacts followed for a decade
@@ -25,9 +25,9 @@ groups:
   - method: Fc-effector function assays
     where: NIH/NIAID CREID pilot study of vaccine responses in survivors
   - method: Flow cytometry, including panel design
-    where: ""
+    where: Kenema Government Hospital VHF laboratory and Tulane
   - method: PBMC isolation and ELISpot
-    where: ""
+    where: Kenema Government Hospital VHF laboratory and Tulane
 - name: Genomics
   methods:
   - method: Illumina library preparation and sequencing runs

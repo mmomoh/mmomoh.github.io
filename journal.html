@@ -1,0 +1,44 @@
+---
+layout: null
+permalink: /journal/
+---
+<!doctype html>
+<html lang="en">
+<head>
+{% include head.html %}
+<title>Field journal | Mambu Momoh</title>
+<meta name="description" content="News from Mambu Momoh: papers, talks and field work on Ebola and Lassa fever.">
+<link rel="canonical" href="{{ site.url }}/journal/">
+<meta property="og:title" content="Field journal | Mambu Momoh">
+<meta property="og:description" content="News from Mambu Momoh: papers, talks and field work on Ebola and Lassa fever.">
+<meta property="og:url" content="{{ site.url }}/journal/">
+<meta property="og:image" content="{{ site.url }}/assets/img/share-2026-12-redesign.jpg">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+{% include header.html current="journal" %}
+<main id="top">
+<section class="page-head" aria-labelledby="page-h">
+  <div class="wrap">
+    <h1 id="page-h">Field journal</h1>
+    <p class="lead">News from the lab, the field and meetings, newest first.</p>
+  </div>
+</section>
+<section class="page-body" aria-label="Field journal">
+  <div class="wrap jwrap">
+    <div>
+      <div class="list">
+        {% for e in site.data.journal.entries %}<div class="li" id="j-{{ forloop.index }}"><div class="d">{{ e.date | escape }}</div><h4>{{ e.title | escape }}</h4><p>{{ e.text | escape }}</p>{% if e.link != "" and e.link %}<p class="jl"><a href="{{ e.link }}" target="_blank" rel="noopener">{{ e.link_text | default: "Read it" | escape }} <svg class="arrow" style="width:10px"><use href="#ext"/></svg></a></p>{% endif %}{% if e.image != "" and e.image %}<figure class="jf"><img src="{{ e.image }}" alt="{{ e.image_alt | escape }}" loading="lazy"></figure>{% endif %}{% if e.images %}<div class="jf-two">{% for im in e.images %}<figure class="jfig"><div class="jf"><img src="{{ im.src }}" alt="{{ im.alt | escape }}" loading="lazy"></div>{% if im.caption != "" and im.caption %}<figcaption>{{ im.caption | escape }}</figcaption>{% endif %}</figure>{% endfor %}</div>{% endif %}</div>
+        {% endfor %}</div>
+    </div>
+    <aside class="who" aria-label="In production">
+      {% include media-next.html %}
+    </aside>
+  </div>
+</section>
+</main>
+{% include footer.html %}
+<script src="/assets/js/site.js" defer></script>
+<script src="/assets/js/viewer.js" defer></script>
+</body>
+</html>

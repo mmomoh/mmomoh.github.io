@@ -2,7 +2,7 @@
 # and from WHO Disease Outbreak News. What is saved below is the fallback shown if those services
 # cannot be reached. Switch either feed off with the two show lines.
 show_openalex: true
-show_who: true
+show_who: false
 orcid: 0000-0001-7091-1027
 openalex_author: https://openalex.org/A5027091105
 snapshot_date: 15 November 2026

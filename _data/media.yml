@@ -1,0 +1,22 @@
+# Work in progress: stories and videos on the way. Shown on the home page (Talks and news) and beside the field journal.
+# Set show to false to hide an item. When one is published, add its link and change the status.
+title: Work in progress
+items:
+- show: true
+  title: My Ebola survivor story
+  format: video and digital product
+  status: In production
+  text: The test result that sent me into the Ebola ward of Kenema Government Hospital in 2014, and what it taught me about testing.
+  link: ''
+- show: true
+  title: Consultation and professional education videos
+  format: video
+  status: Planned
+  text: For laboratory and public health professionals.
+  link: ''
+- show: true
+  title: Field content on social media
+  format: social media
+  status: Planned
+  text: Short pieces recorded during laboratory and field work.
+  link: ''
