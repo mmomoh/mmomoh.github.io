@@ -1,7 +1,25 @@
-# Work in progress: stories and videos on the way. Shown on the home page (Talks and news) and beside the field journal.
+# Work in progress: manuscripts, stories and videos on the way. Shown on the home page (Talks and news) and beside the field journal.
 # Set show to false to hide an item. When one is published, add its link and change the status.
 title: Work in progress
 items:
+- show: true
+  title: Binding and neutralizing antibody over ten years after Ebola
+  format: manuscript
+  status: Draft in progress
+  text: Ebola survivors and their household contacts in Sierra Leone, followed for over a decade.
+  link: ''
+- show: true
+  title: Antibody responses and long-term symptoms after Ebola
+  format: manuscript
+  status: Draft in progress
+  text: A longitudinal cohort of survivors and household contacts in Sierra Leone.
+  link: ''
+- show: true
+  title: Cellular and Fc-mediated responses to Ebola vaccination in survivors
+  format: manuscript
+  status: Draft in progress
+  text: The NIH/NIAID CREID pilot study in Eastern Sierra Leone.
+  link: ''
 - show: true
   title: My Ebola survivor story
   format: video and digital product

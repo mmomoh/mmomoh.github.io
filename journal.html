@@ -18,7 +18,7 @@ permalink: /journal/
 <body>
 {% include header.html current="journal" %}
 <main id="top">
-<section class="page-head" aria-labelledby="page-h">
+<section class="page-head">
   <div class="wrap">
     <h1 id="page-h">Field journal</h1>
     <p class="lead">News from the lab, the field and meetings, newest first.</p>
@@ -28,11 +28,11 @@ permalink: /journal/
   <div class="wrap jwrap">
     <div>
       <div class="list">
-        {% for e in site.data.journal.entries %}<div class="li" id="j-{{ forloop.index }}"><div class="d">{{ e.date | escape }}</div><h4>{{ e.title | escape }}</h4><p>{{ e.text | escape }}</p>{% if e.link != "" and e.link %}<p class="jl"><a href="{{ e.link }}" target="_blank" rel="noopener">{{ e.link_text | default: "Read it" | escape }} <svg class="arrow" style="width:10px"><use href="#ext"/></svg></a></p>{% endif %}{% if e.image != "" and e.image %}<figure class="jf"><img src="{{ e.image }}" alt="{{ e.image_alt | escape }}" loading="lazy"></figure>{% endif %}{% if e.images %}<div class="jf-two">{% for im in e.images %}<figure class="jfig"><div class="jf"><img src="{{ im.src }}" alt="{{ im.alt | escape }}" loading="lazy"></div>{% if im.caption != "" and im.caption %}<figcaption>{{ im.caption | escape }}</figcaption>{% endif %}</figure>{% endfor %}</div>{% endif %}</div>
+        {% for e in site.data.journal.entries %}<div class="li" id="j-{{ forloop.index }}"><div class="d">{{ e.date | escape }}</div><h2>{{ e.title | escape }}</h2><p>{{ e.text | escape }}</p>{% if e.link != "" and e.link %}<p class="jl"><a href="{{ e.link }}" target="_blank" rel="noopener">{{ e.link_text | default: "Read it" | escape }} <svg class="arrow" style="width:10px"><use href="#ext"/></svg></a></p>{% endif %}{% if e.image != "" and e.image %}<figure class="jf"><img src="{{ e.image }}" alt="{{ e.image_alt | escape }}" loading="lazy"></figure>{% endif %}{% if e.images %}<div class="jf-two">{% for im in e.images %}<figure class="jfig"><div class="jf"><img src="{{ im.src }}" alt="{{ im.alt | escape }}" loading="lazy"></div>{% if im.caption != "" and im.caption %}<figcaption>{{ im.caption | escape }}</figcaption>{% endif %}</figure>{% endfor %}</div>{% endif %}</div>
         {% endfor %}</div>
     </div>
     <aside class="who" aria-label="In production">
-      {% include media-next.html %}
+      {% include media-next.html level=2 %}
     </aside>
   </div>
 </section>

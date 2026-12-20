@@ -1,2 +1,2 @@
-<h3>{{ site.data.media.title | escape }}</h3>
+{% assign hl = include.level | default: 3 %}<h{{ hl }}>{{ site.data.media.title | escape }}</h{{ hl }}>
 <ul class="u-list">{% for m in site.data.media.items %}{% if m.show %}<li><span class="d">{{ m.status | escape }}: {{ m.format | escape }}</span>{% if m.link and m.link != "" %}<a href="{{ m.link }}" target="_blank" rel="noopener">{{ m.title | escape }}</a>{% else %}<b>{{ m.title | escape }}</b>{% endif %}{% if m.text and m.text != "" %}<span class="w">{{ m.text | escape }}</span>{% endif %}</li>{% endif %}{% endfor %}</ul>
